@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SIC AI Companion</title>
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIlNJQyBBSSBDb21wYW5pb24iLCAic2hvcnRfbmFtZSI6ICJTSUMgQUkiLCAiZGVzY3JpcHRpb24iOiAiT2ZmbGluZS1maXJzdCBleGhpYml0aW9uIGxlYWQgY2FwdHVyZSB3aXRoIEFJLXBvd2VyZWQgbWVldGluZyB3b3Jrc3BhY2VzLiIsICJzdGFydF91cmwiOiAiLi8iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgImJhY2tncm91bmRfY29sb3IiOiAiI2VlZjFmNyIsICJ0aGVtZV9jb2xvciI6ICIjMmY1ZmRiIiwgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwgImljb25zIjogW3sic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBWUFBQUJTM0d3SEFBQUZSa2xFUVZSNG5PM2RTMUxjU0JRRlVPam9wWml4MlpGWm10bVJQVFo3c1FjZEZRM2xvcFFwdmZ6cG5UTjBZQ21ONzgxVXFvUjRlQUFBQUFBQUFBQUFPSTNIMFFNNDR1dTNYNzlIajRILy9IeDlXakpMeXd4YTJOZXpRaW1tSHFEUW44ZXNaWmh5VUlKL1hyTVZZYXJCQ0g0ZXN4Umhpa0VJZmw2aml6RDA1SUxQeGFnaS9EUGlwQThQd3M5SG8vTFF2WFdDejVhZXEwSFhGVUQ0S2RFeko5MEtJUHpVNkpXWExnVVFmdmJva1p2bUJSQitqbWlkbjZZRkVINGl0TXhSc3dJSVA1RmE1YWxKQVlTZkZscmtLcndBd2s5TDBma0tMWUR3MDBOa3pvWTlDZ0V6Q0N1QTJaK2VvdklXVWdEaFo0U0kzTGtFSXJYREJURDdNOUxSL0ZrQlNPMVFBY3orek9CSURxMEFwTGE3QUdaL1pySTNqLzlHRDRReVA3NS8rZXZQbmwvZUJvd2t0MTByZ05tZkdlM0pwVDBBcVNrQXFWVVh3T1VQTTZ2TnB4V0ExQlNBMUJTQTFCU0ExS29LWUFQTUNtcHlhZ1VnTlFVZ05RVWdOUVVnTlFVZ05RVWdOUVVnTlFVZ05RVWdOUVVnTlFVZ05RVWdOUVVnTlFVZ05lOEZHc1E3Z09aZ0JTQTFCU0ExQlNBMUJTQTFtK0NPYnIwUTl4WWI1SDRVb0tIU3dHLzlQWVZvUndHQzdRMTk2VEdWSVpZQ0JHa1IvSHZuVVlRWU5zRUJlb1YvOURuUHlBcHdRRzBJUzJmdDB1TmFEWTU3clBsaWI0YjdYNjg3T3U0YzdmUHo5YWtvMndxd3cxWW9XNFZ4MUhsWFZGb0FlNEJLOTBMNC9QTFdOSVJieDdjdnFLY0FGYmJDMzRzU3hGR0FRck9FditTY1NsQk9BUXA4RnFqV2x6eGI3cDFmQ2Nvb3dJWjc0WitGRXV5bkFLU21BSGVzTVB0ZldBWDJVWUJQckJUK0N5V29wd0FWWmc3L3hRcGpuSWtDM0hER0dmT00vNllJSG9ZckZEbXp0cjY4ZW41NUUvaENDdERSVmlnOTNkbWZTNkFyclg2aXErYTR0VjlmYzF3K1VvQUNSMmJrSTZFNzhuZXRJbVVVb0tHSUdkZXMzWllDa0pvQ3ZITnJ0dDE3S1JFNWMrODkxcTJ4VzFFK1VnQlNVNEFHM01GWng3U2ZBN1QrRDNlWDVLT3MzMjhyQUtrcEFLa3BBS2twQUtsTnV3bWVkZE5Vb3NYVG1LMi9IeXQvdjQrd0FwQ2FBcndUK2NscDVJd2ErV2wwMXBuK013cEFhZ3JRVU1Sc2E4WnVTd0VLakhvdWY5VFBJV1NpQUZkYXpMaTFyMUJzOWNwRnE4bmZwcjBOZWthWEFLNzR6cUd6VW9CQ1A3NS9DWDFyUTBzdWY4cTVCTHJoakRQeEdmOU5FUlNnd2dvejZ3cGpuSWtDZkdMRjkyemFXOVJUZ0R0V0tvSHc3Nk1BcEtZQUcxWllCY3orK3lsQWdYc2xHRm1FZStjWC9qSUtVR2kyMzhvNDIyK3RYSlVDVkppbEJNSWZSd0VxYlpXZ1pSRzJqaS84OVI1cnZ2anJ0MSsvV3cxa05hVkJQeHJLWHVjNW01K3ZUMFhaVm9BRGFtZjcwcEMyT200bUN0RFJxRHRCZ3YrNTBnTFlBd1FZRVVUaGorRng2Q0Jiei9wSG40Y1lDaERzZlVDanlpRDA3U2hBUTlmQmRVZG5QZ3JRa1dEUHh5YVkxQlNBMUJTQTFCU0ExR3lDQi9IaTJqbFlBVWhOQVVoTkFVaE5BVWhOQVVoTkFVaE5BVWhOQVVoTkFVaE5BVWhOQVVoTkFVaE5BVWhOQVVoTkFVaXRxZ0NsYjl1Q2tXcHlhZ1VnTlFVZ05RVWdOUVVndGVvQzJBZ3pzOXA4V2dGSVRRRkliZmZsak44V3cyejJYSjViQVVodGR3RnNocG5KM2p4YUFVanRVQUdzQXN6Z1NBNnRBS1IydUFCV0FVWTZtajhyQUttRkZNQXF3QWdSdVF0YkFaU0FucUx5NWhLSTFFSUxZQldnaDhpY2hhOEFTa0JMMGZscWNnbWtCTFRRSWxmTjlnQktRS1JXZVdxNkNWWUNJclRNVWZPN1FFckFFYTN6MCtVMnFCS3dSNC9jZFBzY1FBbW8wU3N2WFQ4SVV3Sks5TXpKc0VENm1XS3VqWmdnaHowS1lUWGd2VkY1bUNLRVZvTzhSaytFVXhUZ1FoSHlHQjM4aXlrR2NVMFJ6bXVXNEY5TU5aaHJpbkFlc3dYL1lzcEIzYUlNNjVrMTlPOU5QOEI3bEdJZUs0UWRBQUFBQUFBQWdBeitBSjFuK29rdHhGc1BBQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FZQUFBRDBlTlQ2QUFBUTBFbEVRVlI0bk8zZFRaYlR5TGFBVWZFV1E0RTJ6QWlHQmpNcTJqQVhiZ1B5a1NTMlU3WWlGT2RuNzM2VkpZV1d6cWV3RjdsdEFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUJ3MUp2VkIwQXNIejU5LzduNkdJQjV2bjE5NzduUHRtMENvQjBESHJoRklQUmhvUXN6N0lFUlJFRk5GclVRQXg4NGd5Q293U0ltWnVBREVRaUNuQ3hhTW9ZK0VKa1l5TU5DSldEb0F4bUpnZGdzVGxDR1BsQ0pHSWpIZ2dSajhBT1ZDWUU0TEVRQWhqN1FrUmhZeThWZnlPQUhFQUtydU9nTEdQd0EveElDNTNLeFQyVHdBN3hPQ0p6RFJUNkJ3UTl3UHlFd2w0czdrY0VQY0p3UW1PUC9WaDlBVllZL3dCaWVwM09vcXNIY3FBRHoyQTBZeDRVY3hPQUhPSThRT001WEFBTVkvZ0RuOHR3OVRrRWQ0QVlFV005dXdHUHNBRHpJOEFlSXdmUDRNUUxnQVc0MmdGZzhsKzluMitRT2JqQ0ErSHdsc0k4ZGdKME1mNEFjUEsvM0VRQTd1SmtBY3ZIY2ZwMXRraHZjUUFENStVcmdNanNBVnhqK0FEVjRubDhtQUM1d3N3RFU0cm4rTHdId2dwc0VvQ2JQOTc4SmdHZmNIQUMxZWM3L0lRQitjMU1BOU9CNS80c0EyTndNQU4xNDdnc0FOd0ZBVTkyZi82MERvUHZpQTNUWGVRNjBEWURPaXc3QUgxM25RY3NBNkxyWUFGeldjUzYwQzRDT2l3ekE2N3JOaDFZQjBHMXhBYmhQcHpuUkpnQTZMU29BaitzeUwxb0VRSmZGQkdDTURuT2pmQUIwV0VRQXhxcytQMG9IUVBYRkEyQ3V5bk9rZEFBQUFKZVZEWURLMVFiQWVhck9rNUlCVUhXeEFGaWo0bHdwRndBVkZ3bUE5YXJObDNJQkFBQzhybFFBVktzekFHS3BOR2ZLQkVDbFJRRWdyaXJ6cGtRQVZGa01BSEtvTUhkS0JBQUFjSi8wQVZDaHdnRElKL3Y4U1IwQTJTOCtBTGxsbmtPcEF3QUFlRXphQU1oY1hRRFVrWFVlcFEwQUFPQnhLUU1nYTIwQlVGUEd1WlF1QURKZVpBRHF5emFmMGdVQUFIQmNxZ0RJVmxjQTlKSnBUcVVLQUFCZ2pEUUJrS21xQU9ncnk3eEtFd0FBd0RncEFpQkxUUUhBdHVXWVd5a0NBQUFZSzN3QVpLZ29BSGdwK3Z3S0h3QUF3SGloQXlCNlBRSEFMWkhuV09nQUFBRG1FQUFBMEZEWUFJaThiUUlBZTBXZFoyRURBQUNZNTgzcUE3Z2thaTFCVnY5OWVmZlFmL2Z4ODQvQlJ3SjlmZnY2UHRUTXRRTUFBQTBKQUFCb0tGd0EyUDRIb0tKbzh5MWNBQUFBOHdrQUFHZ29WQUJFMng0QmdKRWl6YmxRQVFBQW5FTUFBRUJEWVFJZzByWUlBTXdTWmQ2RkNRQUE0RHdDQUFBYUVnQUEwRkNJQUlqeWZRZ0FuQ0hDM0FzUkFBREF1UVFBQURRa0FBQ2dvZVVCRU9GN0VBQTQyK3I1dHp3QUFJRHpDUUFBYUVnQUFFQkRBZ0FBR2xvYUFLdC9BQUVBSzYyY2czWUFBS0FoQVFBQURRa0FBR2hJQUFCQVF3SUFBQm9TQUFEUWtBQUFnSWFXQllCL0F3QUExczFET3dBQTBKQUFBSUNHQkFBQU5DUUFBS0FoQVFBQURRa0FBR2hJQUFCQVF3SUFBQm9TQUFEUWtBQUFnSVlFQUFBMEpBQUFvQ0VCQUFBTkNRQUFhRWdBQUVCREFnQUFHaElBQU5DUUFBQ0FoZ1FBQURRa0FBQ2dJUUVBQUEwSkFBQm9TQUFBUUVNQ0FBQWFFZ0FBMEpBQUFJQ0dCQUFBTkNRQUFLQWhBUUFBRFFrQUFHaElBQUJBUTI5WEh3QXczOGZQUDFZZkFoQ01IUUFBYUVnQUFFQkRBZ0FBR2hJQUFOQ1FBQUNBaGdRQUFEUWtBQUNnSVFFQUFBMEpBQUJvU0FBQVFFTUNBQUFhRWdBQTBKQUFBSUNHQkFBQU5PVFBBVU5SLzMxNU4rVC80MDhKUTAwQ0FKSWJOZWp2L2Y4TEE4aE5BRUF5c3dmK1hpK1BReEJBTGdJQWdvc3k4RjhqQ0NBWEFRQUJaUm42dHp3L0J6RUE4UWdBQ0tUQzRML2s2YnlFQU1RaEFHQ3hxa1AvRXJzQ0VJY0FnRVU2RGY1TDdBckFXZ0lBVHRaOThMOGtCR0FOQVFBbk1maHZFd0p3TGdFQWt4bjg5eEVDY0E1L0N3QW1NdndmNTlyQlhIWUFZQUxEYXd5N0FUQ1BIUUFZelBBZnp6V0Y4ZXdBd0NBUmg5VFJOK2RJNTJRM0FNWjZzK3FEUDN6Ni9uUFZaOE5vcXdmbDJVT3gyL25DYk4rK3ZqOTlIZ3NBT0dqRk1JdzJBRjBET0VZQVFDSm5ENzBzQTg5MWdmdXRDQUEvQW9RSG5EbmtQbjcra1dySW5YMjhxNytPZ0t6c0FNQ2R6aGc0bVFiK0hxNFozR1lIQUlLYlBjaXl2ZTN2ZGNaNTJRbUErd2dBMkdubWdLazYrRithZlo0aUFQWVRBTEREck1IU1pmQy9OUE84UlFEc0l3RGdGVE9IZjNjaUFOWVJBSEREakVIUzlhMy9tbG5YUXdUQWJRSUFycGcxL0xsTUJNQzVCQUJjTUhwd2VPdmZaOFoxRWdGd21RQ0FGMllNZis0akFtQStBUURQR1A1eGlBQ1l5NThEaGdrTS9qR2VycVBoRGVQWkFZRGZSZzBadzMrOFVkZFVTTUFmQWdBMnd6OERFUUJqQ1FEYU0venpFQUV3amdDQUFRei84N2pXTUlZQW9MVVJiNElHMHZsR1hITzdBSFFuQUdqTDhNOU5CTUF4QWdBQUdoSUF0T1R0dndhN0FQQTRBVUE3aG44dElnQWVJd0RnVG9aL1BOWUU3aWNBYU1XYkh0ZTROK2hHQU1BZHZHbkdaVzNnUGdLQU5vNis0Umt3OFIxZEk3c0FkQ0lBQUtBaEFVQUwzdjc3c0FzQSt3Z0FlSVhobjQ4MWc5Y0pBTXJ6UnNlOTNETjBJQURnQm0rU2VWazd1TzN0NmdNQXpySDNyZGJnaEI3ZXJQcmdENSsrLzF6MTJmUnhaQ3MzK3lBY3RZM2QrVHBrUDNmeStQYjEvZW56MkE0QUZETGp1K3ZuLzA4REVlcndHd0RLNnZUbTk5K1hkNmY4Y08yc3p4bnB5RnBtTzFlNGh3Q0E1RllNS1lNUjh2TVZBQ1MxZWdnL2ZYNjIzUkxnRnpzQWxGUjkrMy8xOEg4dTByRmM0MnNBK0pjQWdHUWlEcVNJeHdUY0pnRGdtZWh2LzVFSGJlUmoyN2I0YXd0bkV3Q1FSUFFCdTIwNWpoSDRSUUJRVHNVaGxPbWNNaDNyWGhYUENRUUEvQloxaXpqajhJbDZ6RkhYR0ZZUUFCQlkxRUc2Uitaamh3NEVBQUEwSkFBb3BkSmJaNFZ6cVhBT1R5cWRDMnliQUlCdDIrSjlOMXhwMkVRN2wyaHJEYXNJQUFCb1NBQkFNTkhlbUVlb2VFNlFuUUFBZ0lZRUFBQTBKQUFvbzhJMmM0Vnp1S2JDdVZVNEIzZ2lBR2pQcjhMN3NlYXdiVzlYSHdCQUYxMTNFQVJYVEFJZ0tBOEtBR2J5RlFBRTBTSDZPcHdqWkNFQUFLQWhBUUFBRFFrQUFHaElBQUJBUXdJQUFCb1NBQURRa0FBQWdJWUVBQUEwSkFBQW9DRUJBRUYwK0dlUU81d2paQ0VBQUtBaGZ3d0k0Q1IyUUloRUFBVGxRWEdlLzc2OGM3MmI4VWVKd0ZjQUZGSmhpRmM0aDJzcW5GdUZjNEFuQWdBQUdoSUFBTkNRQUlCZ0ttNHpWendueUU0QUFFQkRBZ0MyZUw4S3IvVEdITzFjb3EwMXJDSUFLQ1hhc0RtaXdybFVPSWNubGM0RnRrMEFBRUJMQWdBQ3kveldtZm5Zb1FNQkFMOUYvVzQ0NHlDTmVzeFIxeGhXRUFDVUUzWDRISkhwbkRJZDYxNFZ6d2tFQUNTUllRaGxPRWJnRndFQXowVGZJbzQ4WUNNZjI3YkZYMXM0bXdDQVpDSU8yb2pIQk53bUFDanB5RURLOEtZWWFlQkdPcFpyanF4cGh2T0RSN3hkZlFEQVk1NEcwNnBnTVJnaE56c0FrTnlLUVd6NFEzNENnTEtxZnczdzNNZlBQMDRaeW1kOXpraTIvK0V5WHdGQUljOEgxcWlJTVFTaHBqZXJQdmpEcCs4L1YzMDJ2WGdEL0dYdmRlaDR6cGRVdWc3RTkrM3IrOVBuc1IwQWFNSkFBNTd6R3dDNElkdHZBZmpEMnNGdEFvRHl2UGx5TC9jTUhRZ0FlSVUzeVh5c0dieE9BTkRDMFRjNkF5V1BvMnZsN1o4dUJBQUFOQ1FBYU1NdVFIM2UvbUUvQVFCM0VBRnhXUnU0andDZ0ZXOTRYT1Blb0JzQkFIZnlwaG1QTllIN0NRRGFHZkdtWitERU1XSXR2UDNUa1FDZ0pSRlFnK0VQanhNQUFOQ1FBS0F0dXdDNWVmdUhZd1FBclltQW5BeC9PRTRBd0FBaTREeXVOWXdoQUdodjFKdWd3VFRmcUd2czdSOEVBR3piSmdJeU1QeGhMQUVBdjRtQXVBeC9HTy90NmdPQWlwNEdsb0Z6akppQ2Vld0F3RE9qQjdZQjlyalIxMDZNd2Q4RUFMd2dBdFl6L0dFK0FRQVh6SWdBSWZDNkdkZko4SWZMQkFCY01XTndpSURyWmx3Ynd4K3VFd0J3dzZ3SUVBSi96TG9laGovY0pnRGdGYk1HaVFpWWR3ME1mM2lkQUlBZFprWkF4eENZZWQ2R1Ard2pBR0NubVlPbFN3ak1Qay9ESC9ZVEFIQ0gyUU9tYWdpY2NWNkdQOXpuemFvUC92RHArODlWbncxSG5UbWtzdzQyMXdqMisvYjEvZW56MkE0QVBPRE1nWk50VitEczR6WDg0VEYyQU9DZ0ZjTTUydEJ6RGVDWUZUc0FBZ0FHV1AyR2Z2WXc3SGErTUpzQWdNUldEOFZMamc3S2l1Y0VFUWtBS0NEaTBLekE0S2N5UHdLRUFneXE4VnhUR08vdDZnT0FpcDRHbHQyQVl3eCttTWNPQUV4a2dEM090WU81N0FEQVpIWUQ3bVB3d3prRUFKeEVDTnhtOE1PNUJBQ2NUQWo4emVDSE5RUUFMTkk5QkF4K1dFc0F3R0xQQjJIMUdERDBJUTRCQUlGVTNSVXcrQ0VlQVFBQlZkZ1ZNUFFoTmdFQXdiMGNwRkdEd01DSFhBUUFKQk1sQ0F4OHlFMEFRSExYQnZHb01ERG9vU1lCQUVVWjNNQXQvaFlBQURRa0FBQ2dJUUVBQUEwSkFBQm9TQUFBUUVNQ0FBQWFFZ0FBMEpBQUFJQ0dCQUFBTkNRQUFLQWhBUUFBRFFrQUFHaElBQUJBUXdJQUFCcnk1NENodVArK3ZIdm92L1BuaEtFMk93QUEwSkFBQUlDR0JBQUFOQ1FBQUtBaEFRQUFEUWtBQUdoSUFBQkFRd0lBQUJvU0FBRFFrQUFBZ0lZRUFBQTBKQUFBb0NFQkFBQU5DUUFBYUVnQUFFQkRBZ0FBR2hJQUFOQ1FBQUNBaGdRQUFEUWtBQUNnSVFFQUFBMEpBQUJvU0FBQVFFTUNBQUFhRWdBQTBKQUFBSUNHQkFBQU5DUUFBS0FoQVFBQURRa0FBR2hJQUFCQVF3SUFBQnBhRmdEZnZyNS9zK3F6QVNDS1ZmUFFEZ0FBTkNRQUFLQWhBUUFBRFFrQUFHaElBQUJBUXdJQUFCb1NBQURRME5JQThHOEJBTkRaeWpsb0J3QUFHaElBQU5DUUFBQ0FoZ1FBQURTMFBBRDhFQkNBamxiUHYrVUJBQUNjVHdBQVFFTUNBQUFhQ2hFQXE3OEhBWUF6UlpoN0lRSUFBRGlYQUFDQWhnUUFBRFFVSmdBaWZCOENBTE5GbVhkaEFnQUFPSThBQUlDR1FnVkFsRzBSQUpnaDBwd0xGUUFBd0RrRUFBQTBGQzRBSW0yUEFNQW8wZVpidUFBQUFPWjd1L29BZ0xrK2Z2NngraENBZ0VMdUFFVGJKZ0dBSXlMT3RaQUJBQURNRlRZQUl0WVNBTndyNmp3TEd3QUF3RHdDQUFBYUNoMEFVYmROQUdDUHlITXNkQUFBQUhPRUQ0REk5UVFBMTBTZlgrRURBQUFZTDBVQVJLOG9BSGd1dzl4S0VRQUF3RmhwQWlCRFRRRkFsbm1WSmdBQWdIRlNCVUNXcWdLZ3AweHpLbFVBQUFCanBBdUFUSFVGUUIvWjVsTzZBTmkyZkJjWmdOb3l6cVdVQVFBQUhKTTJBRExXRmdEMVpKMUhhUU1BQUhoYzZnRElXbDBBMUpCNURxVU9nRzNMZmZFQnlDdjcvRWtmQUFEQS9Vb0VRUFlLQXlDWENuT25SQUJzVzQzRkFDQytLdk9tVEFCc1c1MUZBU0NtU25PbVZBQUFBUHVVQzRCS2RRWkFITlhtUzdrQTJMWjZpd1RBV2hYblNza0EyTGFhaXdYQSthck9rN0lCQUFCY1Z6b0FxbFliQU9lb1BFZEtCOEMyMVY0OEFPYXBQai9LQjhDMjFWOUVBTWJxTURkYUJNQzI5VmhNQUk3ck1pL2FCTUMyOVZsVUFCN1RhVTYwQ29CdDY3VzRBT3pYYlQ2MEM0QnQ2N2ZJQU56V2NTNjBESUJ0NjduWUFQeXI2enhvR3dEYjFuZlJBZmlsOHh4b0hRRGIxbnZ4QVRyci92eHZId0RiNWlZQTZNWnpYd0Q4UHpjRFFBK2U5NzhJZ0dmY0ZBQzFlYzcvSVFCZWNITUExT1Q1L2pjQmNJR2JCS0FXei9WL0NZQXIzQ3dBTlhpZVgrYWk3UERoMC9lZnE0OEJnUHNZL0xmWkFkakJUUVNRaStmMjZ3VEFUbTRtZ0J3OHIvZHhrUjdnS3dHQWVBeisrOWdCZUlDYkRDQVd6K1g3Q1lBSHVka0FZdkE4Zm95TE5vQ3ZCQURPWi9BZll3ZGdBRGNod0xrOGQ0OXpBUWV6R3dBd2o4RS9qZ3M1aVJBQUdNZmdIODlYQUpPNFdRSEc4RHlkdzBVOWdkMEFnUHNaL0hPNXVDY1NBZ0N2TS9qUDRTSXZJQVFBL21Yd244dkZYa2dJQUJqOHE3am9BUWdCb0NPRGZ5MFhQeGd4QUZSbTZNZGhJWUlTQWtBbEJuODhGaVFCTVFCa1pPakhabkdTRVFOQVpJWitIaFlxTVRFQVJHRG81MlRSQ2hFRXdCa00vQm9zWW1HQ0FCakJ3Sy9Kb2pZakNvQmJEUHMrTERSL0VRaFFtd0VQQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQVRQTS8xODREcXhlY1UyY0FBQUFBU1VWT1JLNUNZSUk9IiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifV19">
+<meta name="theme-color" content="#2f5fdb">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFRklEQVR4nO3dS1LcSBQFUOjopZix2ZFZmtmRPTZ7sQcdFQ3lopQpvfzpnTN0YCmN781UqoR4eAAAAAAAAAAAOI3H0QM44uu3X79Hj4H//Hx9WjJLywxa2NezQimmHqDQn8esZZhyUIJ/XrMVYarBCH4esxRhikEIfl6jizD05ILPxagi/DPipA8Pws9Ho/LQvXWCz5aeq0HXFUD4KdEzJ90KIPzU6JWXLgUQfvbokZvmBRB+jmidn6YFEH4itMxRswIIP5Fa5alJAYSfFlrkKrwAwk9L0fkKLYDw00NkzoY9CgEzCCuA2Z+eovIWUgDhZ4SI3LkEIrXDBTD7M9LR/FkBSO1QAcz+zOBIDq0ApLa7AGZ/ZrI3j/9GD4QyP75/+evPnl/eBowkt10rgNmfGe3JpT0AqSkAqVUXwOUPM6vNpxWA1BSA1BSA1BSA1KoKYAPMCmpyagUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNe8FGsQ7gOZgBSA1BSA1BSA1BSA1m+CObr0Q9xYb5H4UoKHSwG/9PYVoRwGC7Q196TGVIZYCBGkR/HvnUYQYNsEBeoV/9DnPyApwQG0IS2ft0uNaDY57rPlib4b7X687Ou4c7fPz9ako2wqww1YoW4Vx1HlXVFoAe4BK90L4/PLWNIRbx7cvqKcAFbbC34sSxFGAQrOEv+ScSlBOAQp8FqjWlzxb7p1fCcoowIZ74Z+FEuynAKSmAHesMPtfWAX2UYBPrBT+CyWopwAVZg7/xQpjnIkC3HDGGfOM/6YIHoYrFDmztr68en55E/hCCtDRVig93dmfS6ArrX6iq+a4tV9fc1w+UoACR2bkI6E78netImUUoKGIGdes3ZYCkJoCvHNrtt17KRE5c+891q2xW1E+UgBSU4AG3MFZx7SfA7T+D3eX5KOs328rAKkpAKkpAKkpAKlNuwmeddNUosXTmK2/Hyt/v4+wApCaArwT+clp5Iwa+Wl01pn+MwpAagrQUMRsa8ZuSwEKjHouf9TPIWSiAFdazLi1r1Bs9cpFq8nfpr0NekaXAK74zqGzUoBCP75/CX1rQ0suf8q5BLrhjDPxGf9NERSgwgoz6wpjnIkCfGLF92zaW9RTgDtWKoHw76MApKYAG1ZYBcz++ylAgXslGFmEe+cX/jIKUGi238o422+tXJUCVJilBMIfRwEqbZWgZRG2ji/89R5rvvjrt1+/Ww1kNaVBPxrKXuc5m5+vT0XZVoADamf70pC2Om4mCtDRqDtBgv+50gLYAwQYEUThj+Fx6CBbz/pHn4cYChDsfUCjyiD07ShAQ9fBdUdnPgrQkWDPxyaY1BSA1BSA1BSA1GyCB/Hi2jlYAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUitqgClb9uCkWpyagUgNQUgNQUgNQUgteoC2Agzs9p8WgFITQFIbffljN8Ww2z2XJ5bAUhtdwFshpnJ3jxaAUjtUAGsAszgSA6tAKR2uABWAUY6mj8rAKmFFMAqwAgRuQtbAZSAnqLy5hKI1EILYBWgh8icha8ASkBL0flqcgmkBLTQIlfN9gBKQKRWeWq6CVYCIrTMUfO7QErAEa3z0+U2qBKwR4/cdPscQAmo0SsvXT8IUwJK9MzJsED6mWKujZgghz0KYTXgvVF5mCKEVoO8Rk+EUxTgQhHyGB38iykGcU0RzmuW4F9MNZhrinAeswX/YspB3aIM65k19O9NP8B7lGIeK4QdAAAAAAAAgAz+AJ1n+oktxFsPAAAAAElFTkSuQmCC">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="SIC AI">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFRklEQVR4nO3dS1LcSBQFUOjopZix2ZFZmtmRPTZ7sQcdFQ3lopQpvfzpnTN0YCmN781UqoR4eAAAAAAAAAAAOI3H0QM44uu3X79Hj4H//Hx9WjJLywxa2NezQimmHqDQn8esZZhyUIJ/XrMVYarBCH4esxRhikEIfl6jizD05ILPxagi/DPipA8Pws9Ho/LQvXWCz5aeq0HXFUD4KdEzJ90KIPzU6JWXLgUQfvbokZvmBRB+jmidn6YFEH4itMxRswIIP5Fa5alJAYSfFlrkKrwAwk9L0fkKLYDw00NkzoY9CgEzCCuA2Z+eovIWUgDhZ4SI3LkEIrXDBTD7M9LR/FkBSO1QAcz+zOBIDq0ApLa7AGZ/ZrI3j/9GD4QyP75/+evPnl/eBowkt10rgNmfGe3JpT0AqSkAqVUXwOUPM6vNpxWA1BSA1BSA1BSA1KoKYAPMCmpyagUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNQUgNe8FGsQ7gOZgBSA1BSA1BSA1BSA1m+CObr0Q9xYb5H4UoKHSwG/9PYVoRwGC7Q196TGVIZYCBGkR/HvnUYQYNsEBeoV/9DnPyApwQG0IS2ft0uNaDY57rPlib4b7X687Ou4c7fPz9ako2wqww1YoW4Vx1HlXVFoAe4BK90L4/PLWNIRbx7cvqKcAFbbC34sSxFGAQrOEv+ScSlBOAQp8FqjWlzxb7p1fCcoowIZ74Z+FEuynAKSmAHesMPtfWAX2UYBPrBT+CyWopwAVZg7/xQpjnIkC3HDGGfOM/6YIHoYrFDmztr68en55E/hCCtDRVig93dmfS6ArrX6iq+a4tV9fc1w+UoACR2bkI6E78netImUUoKGIGdes3ZYCkJoCvHNrtt17KRE5c+891q2xW1E+UgBSU4AG3MFZx7SfA7T+D3eX5KOs328rAKkpAKkpAKkpAKlNuwmeddNUosXTmK2/Hyt/v4+wApCaArwT+clp5Iwa+Wl01pn+MwpAagrQUMRsa8ZuSwEKjHouf9TPIWSiAFdazLi1r1Bs9cpFq8nfpr0NekaXAK74zqGzUoBCP75/CX1rQ0suf8q5BLrhjDPxGf9NERSgwgoz6wpjnIkCfGLF92zaW9RTgDtWKoHw76MApKYAG1ZYBcz++ylAgXslGFmEe+cX/jIKUGi238o422+tXJUCVJilBMIfRwEqbZWgZRG2ji/89R5rvvjrt1+/Ww1kNaVBPxrKXuc5m5+vT0XZVoADamf70pC2Om4mCtDRqDtBgv+50gLYAwQYEUThj+Fx6CBbz/pHn4cYChDsfUCjyiD07ShAQ9fBdUdnPgrQkWDPxyaY1BSA1BSA1BSA1GyCB/Hi2jlYAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUhNAUitqgClb9uCkWpyagUgNQUgNQUgNQUgteoC2Agzs9p8WgFITQFIbffljN8Ww2z2XJ5bAUhtdwFshpnJ3jxaAUjtUAGsAszgSA6tAKR2uABWAUY6mj8rAKmFFMAqwAgRuQtbAZSAnqLy5hKI1EILYBWgh8icha8ASkBL0flqcgmkBLTQIlfN9gBKQKRWeWq6CVYCIrTMUfO7QErAEa3z0+U2qBKwR4/cdPscQAmo0SsvXT8IUwJK9MzJsED6mWKujZgghz0KYTXgvVF5mCKEVoO8Rk+EUxTgQhHyGB38iykGcU0RzmuW4F9MNZhrinAeswX/YspB3aIM65k19O9NP8B7lGIeK4QdAAAAAAAAgAz+AJ1n+oktxFsPAAAAAElFTkSuQmCC">
+<style>
+:root{
+  --bg-page:#eef1f7;
+  --bg-card:#ffffff;
+  --border:#e3e7ef;
+  --border-strong:#d3d9e4;
+  --text-primary:#1a2233;
+  --text-secondary:#66708a;
+  --text-muted:#98a1b3;
+  --blue-700:#1f4fc4;
+  --blue-600:#2f5fdb;
+  --blue-500:#3b6fea;
+  --blue-50:#eaf1ff;
+  --green-600:#16a34a;
+  --green-700:#0f7a37;
+  --green-50:#e6f7ea;
+  --amber-700:#b45309;
+  --amber-50:#fef3e0;
+  --purple-500:#7c6cf0;
+  --purple-50:#f1eefe;
+  --red-600:#dc2626;
+  --red-50:#fdecec;
+  --teal-icon-bg:#dcf5e6;
+  --teal-icon:#1f9d55;
+  --radius-sm:8px;
+  --radius-md:12px;
+  --radius-lg:16px;
+  --shadow-sm:0 1px 2px rgba(20,25,40,.06);
+  --shadow-md:0 4px 14px rgba(20,25,40,.08);
+  --font: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:var(--bg-page);
+  color:var(--text-primary);
+  -webkit-font-smoothing:antialiased;
+  overscroll-behavior-y:none;
+}
+button{font-family:inherit;}
+input,textarea,select{font-family:inherit;}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
+}
+
+/* ---------- App shell ---------- */
+#app{
+  max-width:480px;
+  margin:0 auto;
+  min-height:100%;
+  background:var(--bg-page);
+  display:flex;
+  flex-direction:column;
+  position:relative;
+}
+.topbar{
+  background:var(--bg-card);
+  border-bottom:1px solid var(--border);
+  padding:14px 16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:20;
+}
+.topbar-left{display:flex;align-items:center;gap:10px;}
+.brand-icon{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--blue-50);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.brand-icon svg{width:18px;height:18px;}
+.brand-text .name{font-weight:700;font-size:14.5px;line-height:1.2;}
+.brand-text .tag{font-size:11.5px;color:var(--text-muted);}
+.back-btn{
+  width:34px;height:34px;border-radius:50%;border:1px solid var(--border);
+  background:var(--bg-card);display:flex;align-items:center;justify-content:center;
+  cursor:pointer;flex-shrink:0;
+}
+.avatar-chip{
+  display:flex;align-items:center;gap:6px;
+  border:1px solid var(--border);border-radius:20px;
+  padding:5px 10px 5px 5px;cursor:pointer;background:var(--bg-card);
+}
+.avatar-chip .av{
+  width:24px;height:24px;border-radius:50%;background:var(--blue-50);color:var(--blue-700);
+  font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.avatar-chip .nm{font-size:13px;font-weight:600;}
+
+.offline-banner{
+  background:#fff4e0;color:#8a5a12;font-size:12.5px;font-weight:600;
+  padding:8px 16px;display:flex;align-items:center;gap:8px;
+  border-bottom:1px solid #f3dfb0;
+}
+.offline-banner.hidden{display:none;}
+.offline-banner .dot{width:7px;height:7px;border-radius:50%;background:#e08a1c;flex-shrink:0;}
+
+main{flex:1;padding:18px 16px 90px;overflow-y:auto;}
+.screen{display:none;}
+.screen.active{display:block;animation:fadeIn .18s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:none;}}
+
+.page-title{font-size:19px;font-weight:700;margin:2px 0 3px;}
+.page-sub{font-size:12.8px;color:var(--text-secondary);margin:0 0 18px;}
+
+/* ---------- Bottom nav ---------- */
+.bottomnav{
+  position:sticky;bottom:0;
+  background:var(--bg-card);border-top:1px solid var(--border);
+  display:flex;justify-content:space-around;align-items:center;
+  padding:8px 4px calc(8px + env(safe-area-inset-bottom));
+  z-index:20;
+}
+.navitem{
+  display:flex;flex-direction:column;align-items:center;gap:3px;
+  background:none;border:none;color:var(--text-muted);cursor:pointer;
+  font-size:10.8px;font-weight:600;padding:4px 8px;border-radius:10px;
+}
+.navitem svg{width:20px;height:20px;}
+.navitem.active{color:var(--blue-600);}
+
+/* ---------- Cards / generic ---------- */
+.card{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);
+  padding:16px;
+}
+.card + .card{margin-top:14px;}
+.section-label{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--text-muted);text-transform:uppercase;margin-bottom:10px;}
+
+.btn{
+  border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);
+  padding:12px 16px;font-size:14px;font-weight:600;cursor:pointer;color:var(--text-primary);
+  display:flex;align-items:center;justify-content:center;gap:8px;
+}
+.btn:disabled{opacity:.55;cursor:not-allowed;}
+.btn-primary{background:var(--blue-600);border-color:var(--blue-600);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:active:not(:disabled){background:var(--blue-700);}
+.btn-block{width:100%;}
+.btn-danger{color:var(--red-600);border-color:#f3c9c9;}
+.btn svg{width:16px;height:16px;}
+
+.input, textarea.input{
+  width:100%;border:1px solid var(--border-strong);border-radius:10px;padding:10px 12px;
+  font-size:14px;color:var(--text-primary);background:#fff;
+}
+.input:focus, textarea.input:focus{outline:2px solid var(--blue-500);outline-offset:0;border-color:var(--blue-500);}
+label.flabel{font-size:11.5px;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.03em;display:block;margin-bottom:5px;}
+.field{margin-bottom:12px;}
+
+.pill{display:inline-flex;align-items:center;gap:4px;border-radius:20px;padding:3px 10px;font-size:11.5px;font-weight:700;}
+.pill-green{background:var(--green-50);color:var(--green-700);}
+.pill-blue{background:var(--blue-50);color:var(--blue-700);}
+.pill-amber{background:var(--amber-50);color:var(--amber-700);}
+.pill-purple{background:var(--purple-50);color:#5a49c9;}
+.pill-gray{background:#eef0f4;color:var(--text-secondary);}
+
+.toast-wrap{position:fixed;left:0;right:0;bottom:78px;display:flex;justify-content:center;z-index:60;pointer-events:none;}
+.toast{background:#1a2233;color:#fff;font-size:13px;font-weight:600;padding:10px 16px;border-radius:10px;box-shadow:var(--shadow-md);opacity:0;transform:translateY(6px);transition:all .2s ease;max-width:88%;text-align:center;}
+.toast.show{opacity:1;transform:none;}
+
+.empty-state{text-align:center;padding:50px 20px;color:var(--text-secondary);}
+.empty-state svg{width:40px;height:40px;color:var(--text-muted);margin-bottom:10px;}
+.empty-state .t{font-weight:700;color:var(--text-primary);margin-bottom:4px;}
+.empty-state .s{font-size:12.8px;}
+
+/* modal */
+.modal-backdrop{position:fixed;inset:0;background:rgba(20,25,40,.45);display:flex;align-items:flex-end;justify-content:center;z-index:80;opacity:0;pointer-events:none;transition:opacity .2s ease;}
+.modal-backdrop.show{opacity:1;pointer-events:auto;}
+.modal-sheet{background:#fff;border-radius:18px 18px 0 0;width:100%;max-width:480px;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-height:85vh;overflow-y:auto;transform:translateY(16px);transition:transform .22s ease;}
+.modal-backdrop.show .modal-sheet{transform:none;}
+.modal-title{font-size:16px;font-weight:700;margin:0 0 3px;}
+.modal-sub{font-size:12.5px;color:var(--text-secondary);margin:0 0 16px;}
+.modal-close{position:absolute;top:14px;right:16px;width:30px;height:30px;border-radius:50%;border:1px solid var(--border);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;}
+
+::-webkit-scrollbar{width:0;height:0;}
+</style>
+</head>
+<body>
+<div id="app">
+
+  <div class="topbar" id="topbar">
+    <div class="topbar-left" id="topbarLeft">
+      <div class="brand-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#2f5fdb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"></path></svg>
+      </div>
+      <div class="brand-text">
+        <div class="name">SIC AI Companion</div>
+        <div class="tag">Focus on Leads. Leave Rest to AI.</div>
+      </div>
+    </div>
+    <div class="avatar-chip" id="profileChip">
+      <span class="av" id="profileInitial">N</span>
+      <span class="nm" id="profileName">Nasir</span>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#66708a" stroke-width="2.5"><path d="M6 9l6 6 6-6"></path></svg>
+    </div>
+  </div>
+
+  <div class="offline-banner hidden" id="offlineBanner">
+    <span class="dot"></span>
+    <span id="offlineBannerText">You're offline — everything you capture is saved on this device and will be ready to refine once you're back online.</span>
+  </div>
+
+  <main id="main">
+    <!-- Screens are injected by app.js -->
+    <div class="screen active" id="screen-home"></div>
+    <div class="screen" id="screen-processing"></div>
+    <div class="screen" id="screen-workspace"></div>
+    <div class="screen" id="screen-saved"></div>
+    <div class="screen" id="screen-meetings"></div>
+    <div class="screen" id="screen-contacts"></div>
+    <div class="screen" id="screen-contact-detail"></div>
+    <div class="screen" id="screen-reports"></div>
+    <div class="screen" id="screen-settings"></div>
+  </main>
+
+  <div class="bottomnav" id="bottomnav">
+    <button class="navitem active" data-nav="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+      Home
+    </button>
+    <button class="navitem" data-nav="meetings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+      Meetings
+    </button>
+    <button class="navitem" data-nav="contacts">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+      Contacts
+    </button>
+    <button class="navitem" data-nav="reports">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M18 17V9M13 17V5M8 17v-3"></path></svg>
+      Reports
+    </button>
+    <button class="navitem" data-nav="settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+      Settings
+    </button>
+  </div>
+
+  <div class="toast-wrap"><div class="toast" id="toast"></div></div>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal-sheet" id="modalSheet"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://js.puter.com/v2/"></script>
+<script>
+/* ==========================================================================
+   SIC AI Companion — offline-first exhibition lead capture
+   Vanilla JS, IndexedDB storage, manual AI refine via vision API.
+   ========================================================================== */
+(function(){
+"use strict";
+
+/* ---------------- Utils ---------------- */
+function uid(){ return 'm_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2,9); }
+function esc(s){ return (s==null?'':String(s)).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function fmtDate(ts){
+  const d = new Date(ts);
+  return d.toLocaleDateString(undefined,{month:'short',day:'2-digit',year:'numeric'}) + ' at ' +
+         d.toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'});
+}
+function fmtDateShort(ts){
+  const d = new Date(ts);
+  return d.toLocaleDateString(undefined,{month:'short',day:'2-digit'});
+}
+function timeAgo(ts){
+  const s = Math.floor((Date.now()-ts)/1000);
+  if(s<60) return 'just now';
+  if(s<3600) return Math.floor(s/60)+'m ago';
+  if(s<86400) return Math.floor(s/3600)+'h ago';
+  if(s<604800) return Math.floor(s/86400)+'d ago';
+  return fmtDateShort(ts);
+}
+function fmtBytes(n){
+  if(!n) return '0 KB';
+  if(n<1024*1024) return Math.round(n/1024)+' KB';
+  return (n/1024/1024).toFixed(1)+' MB';
+}
+function fmtDuration(sec){
+  sec = Math.round(sec||0);
+  const m = Math.floor(sec/60), s = sec%60;
+  return m+':' + String(s).padStart(2,'0');
+}
+let toastTimer=null;
+function toast(msg, ms){
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>el.classList.remove('show'), ms||2600);
+}
+function blobToDataURL(blob){
+  return new Promise((res,rej)=>{
+    const r = new FileReader();
+    r.onload = ()=>res(r.result);
+    r.onerror = rej;
+    r.readAsDataURL(blob);
+  });
+}
+function dataURLToBase64(durl){ return durl.split(',')[1]; }
+
+function resizeImageFile(file, maxDim, quality){
+  maxDim = maxDim || 1100; quality = quality || 0.74;
+  return new Promise((resolve,reject)=>{
+    const img = new Image();
+    const url = URL.createObjectURL(file);
+    img.onload = ()=>{
+      let {width,height} = img;
+      if(width>maxDim || height>maxDim){
+        if(width>height){ height = Math.round(height*maxDim/width); width = maxDim; }
+        else { width = Math.round(width*maxDim/height); height = maxDim; }
+      }
+      const canvas = document.createElement('canvas');
+      canvas.width = width; canvas.height = height;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(img,0,0,width,height);
+      URL.revokeObjectURL(url);
+      canvas.toBlob(blob=>{
+        if(!blob) return reject(new Error('resize failed'));
+        resolve(blob);
+      }, 'image/jpeg', quality);
+    };
+    img.onerror = ()=>{ URL.revokeObjectURL(url); reject(new Error('image load failed')); };
+    img.src = url;
+  });
+}
+
+/* ---------------- Icons ---------------- */
+const ICONS = {
+  card:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg>',
+  doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M9 13h6M9 17h6"></path></svg>',
+  mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 10a7 7 0 0 0 14 0M12 19v3"></path></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>',
+  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>',
+  plus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg>',
+  trash:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0-1 14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L4 6h16z"></path></svg>',
+  edit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4z"></path></svg>',
+  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M22 6l-10 7L2 6"></path></svg>',
+  download:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg>',
+  chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg>',
+  sparkle:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6z"></path></svg>',
+  tagIcon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 12.3L12.3 20.6a2 2 0 0 1-2.8 0L2 13V3h10l8.6 8.6a2 2 0 0 1 0 2.7z"></path><circle cx="6.5" cy="6.5" r="1"></circle></svg>',
+  building:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V7l6-4 6 4v14M9 9h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1"></path></svg>',
+  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.9 2.2z"></path></svg>',
+  atsign:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"></path></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 13-9 13s-9-7-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>',
+  pause:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"></rect><rect x="14" y="5" width="4" height="14"></rect></svg>',
+  stop:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="1"></rect></svg>',
+  camera:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>',
+  robot:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"></rect><circle cx="9" cy="14" r="1.3" fill="currentColor" stroke="none"></circle><circle cx="15" cy="14" r="1.3" fill="currentColor" stroke="none"></circle><path d="M12 8V4m-3 0h6"></path></svg>',
+  wifi:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a11 11 0 0 1 14 0M8.5 16a6 6 0 0 1 7 0M12 20h.01"></path></svg>',
+  forward:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 17l5-5-5-5M4 18v-2a4 4 0 0 1 4-4h12"></path></svg>',
+  save:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><path d="M17 21v-8H7v8M7 3v5h8"></path></svg>',
+  users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>',
+  info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4M12 8h.01"></path></svg>'
+};
+function ic(name,cls){ return '<span class="i '+(cls||'')+'">'+ICONS[name]+'</span>'; }
+
+/* ---------------- IndexedDB layer ---------------- */
+const DB_NAME='sicCompanionDB', DB_VERSION=2;
+let dbPromise=null;
+function openDB(){
+  if(dbPromise) return dbPromise;
+  dbPromise = new Promise((resolve,reject)=>{
+    const req = indexedDB.open(DB_NAME, DB_VERSION);
+    req.onupgradeneeded = (e)=>{
+      const db = e.target.result;
+      if(!db.objectStoreNames.contains('meetings')){
+        const store = db.createObjectStore('meetings',{keyPath:'id'});
+        store.createIndex('createdAt','createdAt');
+        store.createIndex('status','status');
+      }
+      if(!db.objectStoreNames.contains('settings')){
+        db.createObjectStore('settings',{keyPath:'key'});
+      }
+      if(!db.objectStoreNames.contains('users')){
+        db.createObjectStore('users',{keyPath:'id'});
+      }
+    };
+    req.onsuccess = ()=>resolve(req.result);
+    req.onerror = ()=>reject(req.error);
+  });
+  return dbPromise;
+}
+function tx(storeName, mode){ return openDB().then(db=>db.transaction(storeName,mode).objectStore(storeName)); }
+
+const DB = {
+  async putMeeting(m){ const s = await tx('meetings','readwrite'); return new Promise((res,rej)=>{ const r=s.put(m); r.onsuccess=()=>res(m); r.onerror=()=>rej(r.error); }); },
+  async getMeeting(id){ const s = await tx('meetings','readonly'); return new Promise((res,rej)=>{ const r=s.get(id); r.onsuccess=()=>res(r.result||null); r.onerror=()=>rej(r.error); }); },
+  async deleteMeeting(id){ const s = await tx('meetings','readwrite'); return new Promise((res,rej)=>{ const r=s.delete(id); r.onsuccess=()=>res(); r.onerror=()=>rej(r.error); }); },
+  async getAllMeetings(){ const s = await tx('meetings','readonly'); return new Promise((res,rej)=>{ const r=s.getAll(); r.onsuccess=()=>res((r.result||[]).sort((a,b)=>b.createdAt-a.createdAt)); r.onerror=()=>rej(r.error); }); },
+  async clearAll(){ const s = await tx('meetings','readwrite'); return new Promise((res,rej)=>{ const r=s.clear(); r.onsuccess=()=>res(); r.onerror=()=>rej(r.error); }); },
+  async getSetting(key,def){ const s = await tx('settings','readonly'); return new Promise((res,rej)=>{ const r=s.get(key); r.onsuccess=()=>res(r.result?r.result.value:def); r.onerror=()=>rej(r.error); }); },
+  async setSetting(key,value){ const s = await tx('settings','readwrite'); return new Promise((res,rej)=>{ const r=s.put({key,value}); r.onsuccess=()=>res(); r.onerror=()=>rej(r.error); }); },
+  async putUser(u){ const s = await tx('users','readwrite'); return new Promise((res,rej)=>{ const r=s.put(u); r.onsuccess=()=>res(u); r.onerror=()=>rej(r.error); }); },
+  async deleteUser(id){ const s = await tx('users','readwrite'); return new Promise((res,rej)=>{ const r=s.delete(id); r.onsuccess=()=>res(); r.onerror=()=>rej(r.error); }); },
+  async getAllUsers(){ const s = await tx('users','readonly'); return new Promise((res,rej)=>{ const r=s.getAll(); r.onsuccess=()=>res((r.result||[]).sort((a,b)=>a.createdAt-b.createdAt)); r.onerror=()=>rej(r.error); }); }
+};
+
+/* ---------------- App state ---------------- */
+const state = {
+  screen:'home',
+  capture:{ businessCard:null, brochure:null, voiceNote:null, transcript:'' }, // in-progress capture before saved
+  currentMeetingId:null, // meeting being viewed/edited in screen-workspace
+  meetingsCache:[],
+  contactsFilter:'',
+  meetingsFilter:'',
+  profile:{ name:'Nasir', email:'' },
+  users:[], activeUser:null,
+  recording:{ active:false, recorder:null, chunks:[], startedAt:0, timer:null, stream:null, recog:null },
+  audioPreviewUrl:null
+};
+
+/* ---------------- Router ---------------- */
+function showScreen(name){
+  document.querySelectorAll('.screen').forEach(el=>el.classList.remove('active'));
+  const el = document.getElementById('screen-'+name);
+  if(el) el.classList.add('active');
+  state.screen = name;
+  document.getElementById('main').scrollTop = 0;
+  document.querySelectorAll('.navitem').forEach(b=>{
+    b.classList.toggle('active', b.dataset.nav===name || (name==='workspace'||name==='saved'?b.dataset.nav==='home':false) || (name==='contact-detail'&&b.dataset.nav==='contacts'));
+  });
+  const showNav = ['home','meetings','contacts','reports','settings','contact-detail'].includes(name);
+  document.getElementById('bottomnav').style.display = showNav ? 'flex':'none';
+  if(name==='home') renderHome();
+  if(name==='workspace') renderWorkspace();
+  if(name==='meetings') renderMeetings();
+  if(name==='contacts') renderContacts();
+  if(name==='reports') renderReports();
+  if(name==='settings') renderSettings();
+}
+document.getElementById('bottomnav').addEventListener('click',(e)=>{
+  const btn = e.target.closest('.navitem'); if(!btn) return;
+  if(btn.dataset.nav==='home') resetCapture();
+  showScreen(btn.dataset.nav);
+});
+
+/* ---------------- Modal helper ---------------- */
+function openModal(html){
+  document.getElementById('modalSheet').innerHTML = html;
+  document.getElementById('modalBackdrop').classList.add('show');
+}
+function closeModal(){ document.getElementById('modalBackdrop').classList.remove('show'); }
+document.getElementById('modalBackdrop').addEventListener('click',(e)=>{
+  if(e.target.id==='modalBackdrop') closeModal();
+});
+
+/* ---------------- Online/offline ---------------- */
+function updateOnlineStatus(){
+  const banner = document.getElementById('offlineBanner');
+  banner.classList.toggle('hidden', navigator.onLine);
+  document.querySelectorAll('[data-refine-btn]').forEach(b=>{
+    b.disabled = !navigator.onLine;
+    b.title = navigator.onLine ? '' : 'Connect to wifi to refine with AI';
+  });
+}
+window.addEventListener('online', ()=>{ updateOnlineStatus(); toast("Back online — you can refine with AI now."); });
+window.addEventListener('offline', ()=>{ updateOnlineStatus(); toast("You're offline — captures are still saved on this device."); });
+
+/* ---------------- Init ---------------- */
+async function init(){
+  updateOnlineStatus();
+  let users = await DB.getAllUsers();
+  if(!users.length){
+    const legacyName = await DB.getSetting('profileName','Nasir');
+    const legacyEmail = await DB.getSetting('profileEmail','');
+    const admin = { id:uid(), name:legacyName||'Nasir', email:legacyEmail||'', role:'admin', createdAt:Date.now() };
+    await DB.putUser(admin);
+    users = [admin];
+  }
+  state.users = users;
+  const activeId = await DB.getSetting('activeUserId', users[0].id);
+  state.activeUser = users.find(u=>u.id===activeId) || users[0];
+  state.profile.name = state.activeUser.name; state.profile.email = state.activeUser.email||'';
+  paintTopbarUser();
+  document.getElementById('profileChip').addEventListener('click', openSwitchUserModal);
+  if('serviceWorker' in navigator){
+    /* No separate service-worker file in this single-file build — your captured
+       data still lives safely in IndexedDB regardless, so this isn't required
+       for the offline-save requirement. */
+  }
+  showScreen('home');
+}
+document.addEventListener('DOMContentLoaded', init);
+
+function paintTopbarUser(){
+  const u = state.activeUser;
+  document.getElementById('profileName').textContent = u.name;
+  document.getElementById('profileInitial').textContent = (u.name||'?').trim().charAt(0).toUpperCase();
+}
+
+/* ======================= HOME / CAPTURE SCREEN ======================= */
+
+function resetCapture(){
+  if(state.recording.active) stopRecording(true);
+  state.capture = { businessCard:null, brochure:null, voiceNote:null, transcript:'' };
+}
+
+function captureCardHTML(key, iconName, iconBg, iconColor, title, subtitleEmpty){
+  const item = state.capture[key];
+  const done = !!item;
+  return `
+  <button class="cap-card ${done?'done':''}" data-cap="${key}" type="button">
+    <span class="cap-ico" style="background:${done?'var(--green-50)':iconBg};color:${done?'var(--green-700)':iconColor}">${done?ICONS.check:ICONS[iconName]}</span>
+    <span class="cap-t">${done?title.done:title.label}</span>
+    <span class="cap-s">${done? esc(item.label||subtitleEmpty.done) : subtitleEmpty.label}</span>
+    ${done?'<span class="cap-badge">'+ICONS.check+'</span>':''}
+  </button>`;
+}
+
+function renderHome(){
+  const c = state.capture;
+  const anyCaptured = !!(c.businessCard || c.brochure || c.voiceNote);
+  const el = document.getElementById('screen-home');
+  el.innerHTML = homeStyles() + `
+  <div class="page-title">Capture New Meeting</div>
+  <div class="page-sub">Collect information and let AI build your meeting workspace.</div>
+
+  <div class="cap-grid">
+    ${captureCardHTML('businessCard','card','var(--teal-icon-bg)','var(--teal-icon)',
+      {label:'Business Card',done:'Business Card'},
+      {label:'Scan or upload business card',done:'Captured — ready to scan'})}
+    ${captureCardHTML('brochure','doc','var(--blue-50)','var(--blue-600)',
+      {label:'Brochure',done:'Brochure'},
+      {label:'Upload product or company brochure',done:''})}
+    ${captureCardHTML('voiceNote','mic','var(--purple-50)','var(--purple-500)',
+      {label:'Voice Note',done:'Voice Note'},
+      {label:'Record key discussion or notes',done:''})}
+  </div>
+
+  ${state.recording.active?`
+  <div class="rec-panel">
+    <span class="rec-dot"></span>
+    <div style="flex:1;">
+      <div style="font-size:13px;font-weight:700;">Recording voice note…</div>
+      <div style="font-size:11.5px;color:var(--text-secondary);">Tap stop when you're done</div>
+    </div>
+    <span class="rec-time" id="recTimer">00:00</span>
+    <button class="btn" id="stopRecBtn" style="padding:8px 12px;border-color:#e23b3b;color:#e23b3b;">${ic('stop')}</button>
+  </div>`:''}
+
+  <button class="btn btn-primary btn-block gen-btn" id="generateBtn" ${anyCaptured?'':'disabled'}>
+    ${ic('sparkle')} Generate Meeting Workspace
+  </button>
+
+  <div class="info-banner">
+    <span class="i">${ICONS.info}</span>
+    <span>AI will analyze all inputs and prepare a complete meeting workspace for you. Works offline — refine when you're back on wifi.</span>
+  </div>
+
+  <input type="file" id="bcInput" accept="image/*" capture="environment" style="display:none">
+  <input type="file" id="brInput" accept="image/*,application/pdf" style="display:none">
+  `;
+
+  el.querySelector('[data-cap="businessCard"]').addEventListener('click', ()=>document.getElementById('bcInput').click());
+  el.querySelector('[data-cap="brochure"]').addEventListener('click', ()=>document.getElementById('brInput').click());
+  el.querySelector('[data-cap="voiceNote"]').addEventListener('click', ()=>{
+    if(state.recording.active) return;
+    if(state.capture.voiceNote){ previewVoiceNote(state.capture.voiceNote); return; }
+    startRecording();
+  });
+  document.getElementById('bcInput').addEventListener('change', (e)=>handleImageCapture(e,'businessCard'));
+  document.getElementById('brInput').addEventListener('change', (e)=>handleBrochureCapture(e));
+  const stopBtn = document.getElementById('stopRecBtn');
+  if(stopBtn) stopBtn.addEventListener('click', ()=>stopRecording(false));
+  document.getElementById('generateBtn').addEventListener('click', generateWorkspace);
+  updateOnlineStatus();
+}
+
+function homeStyles(){
+  return `
+  <style>
+    .cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;}
+    .cap-card{position:relative;background:var(--bg-card);border:1.5px solid var(--border);border-radius:var(--radius-md);
+      padding:16px 8px 12px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;text-align:center;}
+    .cap-card.done{border-color:var(--green-600);background:var(--green-50);}
+    .cap-ico{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+    .cap-ico svg{width:19px;height:19px;}
+    .cap-t{font-size:12.5px;font-weight:700;color:var(--text-primary);}
+    .cap-s{font-size:10.8px;color:var(--text-secondary);line-height:1.25;}
+    .cap-card.done .cap-t{color:var(--green-700);}
+    .cap-badge{position:absolute;bottom:-6px;right:calc(50% - 34px);width:18px;height:18px;border-radius:50%;background:var(--green-600);color:#fff;display:flex;align-items:center;justify-content:center;}
+    .cap-badge svg{width:10px;height:10px;}
+    .gen-btn{width:100%;margin-bottom:12px;}
+    .rec-panel{display:flex;align-items:center;gap:12px;background:var(--purple-50);border:1px solid #e2dbfb;border-radius:var(--radius-md);padding:12px 14px;margin-bottom:14px;}
+    .rec-dot{width:10px;height:10px;border-radius:50%;background:#e23b3b;animation:pulseDot 1.1s infinite;}
+    @keyframes pulseDot{0%,100%{opacity:1;}50%{opacity:.3;}}
+    .rec-time{font-weight:700;font-variant-numeric:tabular-nums;}
+    .info-banner{display:flex;gap:10px;align-items:flex-start;background:var(--blue-50);color:var(--blue-700);border-radius:var(--radius-md);padding:12px 14px;font-size:12.3px;line-height:1.4;}
+    .info-banner .i{flex-shrink:0;margin-top:1px;display:inline-flex;}
+    .info-banner .i svg{width:16px;height:16px;}
+  </style>`;
+}
+
+async function handleImageCapture(e, key){
+  const file = e.target.files[0]; if(!file) return;
+  try{
+    const blob = await resizeImageFile(file, 1100, 0.74);
+    state.capture[key] = { blob, mime:'image/jpeg', label:'Captured — ready to scan', name:file.name, size:blob.size };
+    toast('Business card saved to this device.');
+  }catch(err){ toast('Could not read that image. Try again.'); }
+  finally{ e.target.value=''; renderHome(); }
+}
+
+async function handleBrochureCapture(e){
+  const file = e.target.files[0]; if(!file) return;
+  try{
+    let blob, mime;
+    if(file.type==='application/pdf'){ blob = file; mime='application/pdf'; }
+    else { blob = await resizeImageFile(file, 1400, 0.76); mime='image/jpeg'; }
+    state.capture.brochure = { blob, mime, label:file.name, name:file.name, size:blob.size };
+    toast('Brochure saved to this device.');
+  }catch(err){ toast('Could not read that file. Try again.'); }
+  finally{ e.target.value=''; renderHome(); }
+}
+
+/* ---- Voice recording ---- */
+const recogAvailable = ('webkitSpeechRecognition' in window) || ('SpeechRecognition' in window);
+async function startRecording(){
+  try{
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    state.recording.stream = stream;
+    const mime = (window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported('audio/webm')) ? 'audio/webm' : '';
+    const rec = mime ? new MediaRecorder(stream,{mimeType:mime}) : new MediaRecorder(stream);
+    state.recording.chunks = [];
+    rec.ondataavailable = (e)=>{ if(e.data && e.data.size) state.recording.chunks.push(e.data); };
+    rec.onstop = onRecordingStopped;
+    state.recording.recorder = rec;
+    state.recording.active = true;
+    state.recording.startedAt = Date.now();
+    state.recording.transcript = '';
+    rec.start();
+
+    if(recogAvailable && navigator.onLine){
+      try{
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        const recog = new SR();
+        recog.continuous = true; recog.interimResults = false;
+        recog.onresult = (ev)=>{
+          let text='';
+          for(let i=0;i<ev.results.length;i++) text += ev.results[i][0].transcript + ' ';
+          state.recording.transcript = text.trim();
+        };
+        recog.onerror = ()=>{};
+        recog.start();
+        state.recording.recog = recog;
+      }catch(err){ state.recording.recog = null; }
+    }
+
+    state.recording.timer = setInterval(()=>{
+      const s = Math.floor((Date.now()-state.recording.startedAt)/1000);
+      const elTimer = document.getElementById('recTimer');
+      if(elTimer) elTimer.textContent = fmtDuration(s);
+    },500);
+    renderHome();
+  }catch(err){
+    toast("Couldn't access the microphone. Check permissions.");
+  }
+}
+function onRecordingStopped(){
+  const durationSec = Math.floor((Date.now()-state.recording.startedAt)/1000);
+  const mimeType = (state.recording.recorder && state.recording.recorder.mimeType) ? state.recording.recorder.mimeType : 'audio/webm';
+  const blob = new Blob(state.recording.chunks, {type:mimeType});
+  state.capture.voiceNote = { blob, mime:mimeType, durationSec, label: fmtDuration(durationSec)+' recording', size:blob.size,
+    transcript: state.recording.transcript || '' };
+  if(state.recording.stream) state.recording.stream.getTracks().forEach(t=>t.stop());
+  state.recording.active=false; state.recording.recorder=null; state.recording.chunks=[]; state.recording.stream=null;
+  clearInterval(state.recording.timer);
+  toast('Voice note saved to this device.');
+  renderHome();
+}
+function stopRecording(silent){
+  if(state.recording.recog){ try{ state.recording.recog.stop(); }catch(e){} }
+  if(state.recording.recorder && state.recording.recorder.state!=='inactive'){
+    if(silent) state.recording.recorder.onstop = ()=>{ if(state.recording.stream) state.recording.stream.getTracks().forEach(t=>t.stop()); };
+    state.recording.recorder.stop();
+  }
+  if(silent){ state.recording.active=false; clearInterval(state.recording.timer); }
+}
+function previewVoiceNote(vn){
+  const url = URL.createObjectURL(vn.blob);
+  openModal(`
+    <button class="modal-close" id="mClose">${ic('x')}</button>
+    <div class="modal-title">Voice note</div>
+    <div class="modal-sub">${fmtDuration(vn.durationSec)} · ${fmtBytes(vn.size)}</div>
+    <audio controls style="width:100%;margin:10px 0 14px;" src="${url}"></audio>
+    ${vn.transcript?`<div class="field"><label class="flabel">Live transcript</label><div class="card" style="padding:12px;font-size:13px;color:var(--text-secondary);">${esc(vn.transcript)}</div></div>`:''}
+    <button class="btn btn-block btn-danger" id="removeVN">${ic('trash')} Remove voice note</button>
+  `);
+  document.getElementById('mClose').addEventListener('click', closeModal);
+  document.getElementById('removeVN').addEventListener('click', ()=>{ state.capture.voiceNote=null; closeModal(); renderHome(); });
+}
+
+/* ======================= GENERATE / PROCESSING / REFINE ======================= */
+
+function blankMeeting(){
+  return {
+    id: uid(), createdAt: Date.now(), updatedAt: Date.now(), status:'draft', refinedAt:null,
+    capturedBy: state.activeUser ? { id: state.activeUser.id, name: state.activeUser.name } : null,
+    contact:{name:'',company:'',designation:'',email:'',phone:'',location:''},
+    productTags:[], aiSummary:'', keyPoints:[], nextActions:[], notes:'', tags:[],
+    attachments:{ businessCard:null, brochure:null, voiceNote:null }
+  };
+}
+
+async function generateWorkspace(){
+  const c = state.capture;
+  if(!c.businessCard && !c.brochure && !c.voiceNote){ toast('Add at least one input first.'); return; }
+  const m = blankMeeting();
+  if(c.businessCard) m.attachments.businessCard = {blob:c.businessCard.blob, mime:c.businessCard.mime, name:c.businessCard.name||'Business Card', size:c.businessCard.size};
+  if(c.brochure) m.attachments.brochure = {blob:c.brochure.blob, mime:c.brochure.mime, name:c.brochure.name||'Brochure', size:c.brochure.size};
+  if(c.voiceNote) m.attachments.voiceNote = {blob:c.voiceNote.blob, mime:c.voiceNote.mime, durationSec:c.voiceNote.durationSec, size:c.voiceNote.size, transcript:c.voiceNote.transcript||''};
+  if(c.voiceNote && c.voiceNote.transcript) m.notes = c.voiceNote.transcript;
+
+  // Offline-first: persist immediately, no matter what happens next.
+  await DB.putMeeting(m);
+  state.currentMeetingId = m.id;
+  resetCapture();
+
+  if(!navigator.onLine){
+    toast("Saved on this device. Refine with AI once you're back online.");
+    state.currentMeetingId = m.id;
+    showScreen('workspace');
+    return;
+  }
+  await runRefine(m.id, true);
+}
+
+function processingStepsFor(m){
+  const steps = [];
+  if(m.attachments.businessCard) steps.push({key:'bc', label:'Reading Business Card', icon:'card'});
+  if(m.attachments.brochure) steps.push({key:'br', label:'Reading Brochure', icon:'doc'});
+  if(m.attachments.voiceNote) steps.push({key:'vn', label:'Processing Voice Note', icon:'mic'});
+  steps.push({key:'ex', label:'Extracting Key Information', icon:'search'});
+  steps.push({key:'pw', label:'Preparing Meeting Workspace', icon:'clock'});
+  return steps;
+}
+
+function renderProcessing(steps){
+  const el = document.getElementById('screen-processing');
+  el.innerHTML = `
+  <style>
+    .proc-wrap{display:flex;gap:16px;align-items:flex-start;}
+    .proc-list{flex:1;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;}
+    .proc-row{display:flex;align-items:center;gap:10px;padding:14px 14px;border-bottom:1px solid var(--border);font-size:13px;font-weight:600;}
+    .proc-row:last-child{border-bottom:none;}
+    .proc-row .pico{width:26px;height:26px;border-radius:8px;background:var(--blue-50);color:var(--blue-600);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+    .proc-row .pico svg{width:13px;height:13px;}
+    .proc-status{margin-left:auto;width:20px;height:20px;border-radius:50%;border:2px solid var(--border-strong);flex-shrink:0;display:flex;align-items:center;justify-content:center;}
+    .proc-row.done .proc-status{background:var(--green-600);border-color:var(--green-600);color:#fff;}
+    .proc-row.done .proc-status svg{width:11px;height:11px;}
+    .proc-row.active .proc-status{border-color:var(--blue-500);border-top-color:transparent;animation:spin .8s linear infinite;}
+    @keyframes spin{to{transform:rotate(360deg);}}
+    .proc-bot{width:150px;flex-shrink:0;background:var(--purple-50);border-radius:var(--radius-lg);padding:20px 12px;text-align:center;}
+    .proc-bot .rb{width:56px;height:56px;border-radius:16px;background:var(--blue-500);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;}
+    .proc-bot .rb svg{width:26px;height:26px;}
+    .proc-bot p{font-size:11px;color:var(--text-secondary);margin:0;}
+    @media (max-width:360px){.proc-bot{display:none;}}
+  </style>
+  <div class="page-title">AI is analyzing your inputs…</div>
+  <div class="page-sub">This runs right on this meeting — feel free to wait or keep browsing.</div>
+  <div class="proc-wrap">
+    <div class="proc-list">
+      ${steps.map((s,i)=>`
+        <div class="proc-row" id="prow-${s.key}">
+          <span class="pico">${ICONS[s.icon]}</span>
+          <span>${s.label}</span>
+          <span class="proc-status">${ic('check')}</span>
+        </div>`).join('')}
+    </div>
+    <div class="proc-bot">
+      <div class="rb">${ICONS.robot}</div>
+      <p>This may take a few seconds. Please wait…</p>
+    </div>
+  </div>
+  `;
+}
+
+function markStep(key, mode){
+  const row = document.getElementById('prow-'+key);
+  if(!row) return;
+  row.classList.remove('active','done');
+  if(mode) row.classList.add(mode);
+}
+
+async function runRefine(meetingId, fromCapture){
+  const m = await DB.getMeeting(meetingId);
+  if(!m) return;
+  if(!navigator.onLine){ toast("You're offline — connect to wifi to refine with AI."); return; }
+  const steps = processingStepsFor(m);
+  showScreen('processing');
+  renderProcessing(steps);
+
+  // Cosmetic sequential progress while the real request is in flight.
+  let i=0;
+  const seqTimer = setInterval(()=>{
+    if(i>0) markStep(steps[i-1].key,'done');
+    if(i<steps.length-1){ markStep(steps[i].key,'active'); }
+    i++;
+    if(i>=steps.length){ clearInterval(seqTimer); }
+  }, 550);
+
+  let result, apiError=null;
+  try{
+    result = await callRefineAPI(m);
+  }catch(err){
+    apiError = err;
+  }
+  clearInterval(seqTimer);
+  steps.forEach(s=>markStep(s.key,'done'));
+  await new Promise(r=>setTimeout(r, 450));
+
+  if(apiError){
+    const reason = (apiError && apiError.message) ? apiError.message : 'Unknown error';
+    toast("AI refine failed: "+reason.slice(0,120), 6000);
+    state.currentMeetingId = m.id;
+    showScreen('workspace');
+    return;
+  }
+
+  Object.assign(m.contact, result.contact||{});
+  m.productTags = result.productTags||[];
+  m.aiSummary = result.summary||'';
+  m.keyPoints = result.keyPoints||[];
+  m.nextActions = (result.nextActions||[]).map(a=> typeof a==='string' ? {id:uid(),label:a,priority:'Medium',done:false} : {id:uid(),label:a.label,priority:a.priority||'Medium',done:false});
+  m.tags = result.tags||[];
+  if(result.notes && !m.notes) m.notes = result.notes;
+  m.status = 'refined';
+  m.refinedAt = Date.now();
+  m.updatedAt = Date.now();
+  await DB.putMeeting(m);
+  state.currentMeetingId = m.id;
+  showScreen('workspace');
+}
+
+async function callRefineAPI(m){
+  if(typeof puter === 'undefined'){
+    throw new Error('AI library failed to load — check your connection and try again.');
+  }
+  let instructions = `You are helping an exhibition sales rep organize a meeting they just captured. Based on the attached inputs, return ONLY a raw JSON object (no markdown fences, no commentary) with exactly this shape:
+{
+ "contact": {"name":"","company":"","designation":"","email":"","phone":"","location":""},
+ "productTags": ["short product/interest tags, max 3"],
+ "summary": "one or two sentence AI summary of the meeting, third person",
+ "keyPoints": ["3-6 short bullet points of key discussion points"],
+ "nextActions": [{"label":"short action","priority":"High|Medium|Low"}],
+ "tags": ["3-5 short tags like product name, country, lead type"],
+ "notes": "short free-text notes, only if inferable"
+}
+Leave any field "" or [] if the inputs don't contain that information — never invent facts. Use the business card for contact fields, the brochure for product context, and any transcript for discussion notes.`;
+
+  if(m.attachments.voiceNote && m.attachments.voiceNote.transcript){
+    instructions += `\n\nVoice note transcript:\n"""${m.attachments.voiceNote.transcript}"""`;
+  }
+
+  const contentBlocks = [];
+  const tempPaths = [];
+  try{
+    if(m.attachments.businessCard){
+      const f = new File([m.attachments.businessCard.blob], 'business-card.jpg', {type:'image/jpeg'});
+      const uploaded = await puter.fs.write('sic_tmp_bc_'+Date.now()+'.jpg', f);
+      contentBlocks.push({type:'file', puter_path: uploaded.path});
+      tempPaths.push(uploaded.path);
+    }
+    if(m.attachments.brochure){
+      const isPdf = m.attachments.brochure.mime==='application/pdf';
+      const f = new File([m.attachments.brochure.blob], isPdf?'brochure.pdf':'brochure.jpg', {type:m.attachments.brochure.mime});
+      const uploaded = await puter.fs.write('sic_tmp_br_'+Date.now()+(isPdf?'.pdf':'.jpg'), f);
+      contentBlocks.push({type:'file', puter_path: uploaded.path});
+      tempPaths.push(uploaded.path);
+    }
+    contentBlocks.push({type:'text', text:instructions});
+
+    const response = await puter.ai.chat(
+      [{role:'user', content: contentBlocks}],
+      {model:'claude-sonnet-4-6'}
+    );
+
+    const textBlock = extractPuterResponseText(response);
+    const clean = textBlock.replace(/^```json/i,'').replace(/^```/,'').replace(/```$/,'').trim();
+    return JSON.parse(clean);
+  } finally {
+    for(const p of tempPaths){ try{ await puter.fs.delete(p); }catch(e){} }
+  }
+}
+
+function extractPuterResponseText(response){
+  if(!response) return '';
+  if(typeof response === 'string') return response;
+  const content = response.message && response.message.content;
+  if(typeof content === 'string') return content;
+  if(Array.isArray(content)) return content.map(b=> typeof b==='string'?b:(b.text||'')).join('\n').trim();
+  return String(response);
+}
+
+
+/* ======================= WORKSPACE (view/edit a meeting) ======================= */
+
+let wsTab = 'overview';
+let wsMeeting = null; // in-memory working copy
+
+async function renderWorkspace(){
+  const id = state.currentMeetingId;
+  wsMeeting = await DB.getMeeting(id);
+  if(!wsMeeting){ showScreen('meetings'); return; }
+  wsTab = 'overview';
+  paintWorkspace();
+}
+
+function priorityPillClass(p){ return p==='High' ? 'pill-amber' : p==='Low' ? 'pill-gray' : 'pill-blue'; }
+
+function paintWorkspace(){
+  const m = wsMeeting;
+  const el = document.getElementById('screen-workspace');
+  const refined = m.status==='refined';
+  el.innerHTML = wsStyles() + `
+  <div class="ws-head">
+    <button class="back-btn" id="wsBack">${ic('chev')}</button>
+    <div style="flex:1;">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <div class="page-title" style="margin:0;">Meeting Workspace</div>
+        ${refined?`<span class="pill pill-green">${ic('sparkle')} Generated by AI</span>`:`<span class="pill pill-gray">Draft — not yet refined</span>`}
+      </div>
+      <div class="page-sub" style="margin:2px 0 0;">Captured on ${fmtDate(m.createdAt)}${state.users.length>1 && m.capturedBy ? ' · by '+esc(m.capturedBy.name) : ''}</div>
+    </div>
+  </div>
+
+  ${!refined?`
+  <button class="btn btn-primary btn-block" id="refineNowBtn" data-refine-btn style="margin-bottom:14px;">
+    ${ic('sparkle')} ${navigator.onLine?'Refine with AI':'Refine with AI — connect to wifi'}
+  </button>`:''}
+
+  <div class="seg" id="wsTabs">
+    <button class="seg-btn ${wsTab==='overview'?'active':''}" data-tab="overview">Overview</button>
+    <button class="seg-btn ${wsTab==='actions'?'active':''}" data-tab="actions">Actions</button>
+  </div>
+
+  <div id="wsBody"></div>
+
+  <div class="ws-footer">
+    <button class="btn" id="forwardBtn">${ic('forward')} Forward</button>
+    <button class="btn btn-primary" id="saveBtn">${ic('save')} Save Workspace</button>
+  </div>
+  `;
+
+  document.getElementById('wsBack').addEventListener('click', ()=>showScreen(m.status==='refined'||m.updatedAt>m.createdAt?'meetings':'home'));
+  document.getElementById('wsTabs').addEventListener('click',(e)=>{
+    const b=e.target.closest('.seg-btn'); if(!b) return;
+    wsTab=b.dataset.tab; paintWorkspace();
+  });
+  const rb = document.getElementById('refineNowBtn');
+  if(rb) rb.addEventListener('click', ()=>runRefine(m.id,false));
+  document.getElementById('forwardBtn').addEventListener('click', ()=>openForwardModal(m));
+  document.getElementById('saveBtn').addEventListener('click', saveWorkspace);
+
+  renderWsBody();
+  updateOnlineStatus();
+}
+
+function wsStyles(){
+  return `<style>
+    .ws-head{display:flex;gap:10px;align-items:flex-start;margin-bottom:14px;}
+    .seg{display:flex;background:#eef0f5;border-radius:10px;padding:3px;margin-bottom:14px;}
+    .seg-btn{flex:1;border:none;background:none;padding:9px;border-radius:8px;font-size:13px;font-weight:700;color:var(--text-secondary);cursor:pointer;}
+    .seg-btn.active{background:#fff;color:var(--blue-700);box-shadow:var(--shadow-sm);}
+    .ws-footer{display:flex;gap:10px;margin-top:16px;}
+    .ws-footer .btn{flex:1;}
+    .kv-row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--border);font-size:13px;}
+    .kv-row:last-child{border-bottom:none;}
+    .kv-row .k{color:var(--text-muted);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;flex-shrink:0;padding-top:3px;}
+    .kv-row input{border:none;background:none;font-weight:700;text-align:right;font-size:13px;color:var(--text-primary);padding:2px 0;width:60%;}
+    .kv-row input:focus{outline:none;border-bottom:1.5px solid var(--blue-500);}
+    .summary-card{background:var(--blue-50);border-radius:var(--radius-lg);padding:14px;font-size:13px;line-height:1.5;color:#233;margin-bottom:14px;}
+    .summary-card b{color:var(--blue-700);}
+    .kp-list{list-style:none;margin:0;padding:0;}
+    .kp-list li{display:flex;gap:8px;font-size:13px;padding:5px 0;align-items:flex-start;}
+    .kp-list li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--blue-500);margin-top:6px;flex-shrink:0;}
+    .kp-list input{flex:1;border:none;background:none;font-size:13px;padding:1px 0;}
+    .kp-list input:focus{outline:none;border-bottom:1px solid var(--blue-400,#7fa5f5);}
+    .kp-del{border:none;background:none;color:var(--text-muted);cursor:pointer;padding:0 2px;}
+    .tags-wrap{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+    .tag-del{margin-left:2px;cursor:pointer;opacity:.7;}
+    .addrow{display:flex;gap:8px;margin-top:8px;}
+    .addrow input{flex:1;}
+    .action-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);}
+    .action-row:last-child{border-bottom:none;}
+    .action-row input[type=checkbox]{width:19px;height:19px;accent-color:var(--green-600);flex-shrink:0;}
+    .action-row .lbl{flex:1;font-size:13.5px;font-weight:600;}
+    .action-row.done .lbl{text-decoration:line-through;color:var(--text-muted);}
+    .action-row select{border:1px solid var(--border-strong);border-radius:8px;font-size:11px;font-weight:700;padding:4px 6px;background:#fff;}
+    .att-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--border);font-size:12.8px;}
+    .att-row:last-child{border-bottom:none;}
+    .att-row .aico{width:30px;height:30px;border-radius:8px;background:var(--blue-50);color:var(--blue-600);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+    .att-row .aico svg{width:14px;height:14px;}
+    .att-row .an{font-weight:700;}
+    .att-row .as{color:var(--text-muted);font-size:11px;}
+  </style>`;
+}
+
+function renderWsBody(){
+  const m = wsMeeting;
+  const body = document.getElementById('wsBody');
+  if(wsTab==='overview'){
+    body.innerHTML = `
+    <div class="section-label">Contact Information</div>
+    <div class="card" style="margin-bottom:14px;">
+      ${['name','company','designation','email','phone','location'].map(f=>`
+        <div class="kv-row">
+          <span class="k">${f}</span>
+          <input data-field="${f}" value="${esc(m.contact[f]||'')}" placeholder="—">
+        </div>`).join('')}
+    </div>
+    <div class="tags-wrap" style="margin-bottom:16px;" id="prodTagsWrap"></div>
+
+    ${m.aiSummary?`<div class="summary-card"><b>AI Summary —</b> ${esc(m.aiSummary)}</div>`:
+      `<div class="summary-card" style="background:#f4f5f8;color:var(--text-secondary);">No AI summary yet. Refine with AI to generate one, or add notes manually in the Actions tab.</div>`}
+
+    <div class="section-label">Key Discussion Points</div>
+    <div class="card">
+      <ul class="kp-list" id="kpList"></ul>
+      <div class="addrow"><input class="input" id="kpNew" placeholder="Add a discussion point…"><button class="btn" id="kpAdd">${ic('plus')}</button></div>
+    </div>`;
+    renderProductTags();
+    renderKeyPoints();
+    body.querySelectorAll('[data-field]').forEach(inp=>{
+      inp.addEventListener('input', ()=>{ m.contact[inp.dataset.field] = inp.value; });
+    });
+    document.getElementById('kpAdd').addEventListener('click', ()=>{
+      const v = document.getElementById('kpNew').value.trim();
+      if(!v) return;
+      m.keyPoints.push(v);
+      document.getElementById('kpNew').value='';
+      renderKeyPoints();
+    });
+  } else {
+    body.innerHTML = `
+    <div class="section-label">Next Actions</div>
+    <div class="card" style="margin-bottom:14px;">
+      <div id="actList"></div>
+      <div class="addrow"><input class="input" id="actNew" placeholder="Add a next action…"><button class="btn" id="actAdd">${ic('plus')}</button></div>
+    </div>
+
+    <div class="section-label">Notes</div>
+    <div class="card" style="margin-bottom:14px;">
+      <textarea class="input" id="notesBox" rows="3" placeholder="Add notes for follow-up…">${esc(m.notes||'')}</textarea>
+    </div>
+
+    <div class="section-label">Attachments</div>
+    <div class="card" style="margin-bottom:14px;" id="attList"></div>
+
+    <div class="section-label">Tags</div>
+    <div class="card">
+      <div class="tags-wrap" id="tagsWrap"></div>
+      <div class="addrow"><input class="input" id="tagNew" placeholder="Add a tag…"><button class="btn" id="tagAdd">${ic('plus')}</button></div>
+    </div>`;
+    renderActions(); renderAttachments(); renderTags();
+    document.getElementById('notesBox').addEventListener('input', (e)=>{ m.notes = e.target.value; });
+    document.getElementById('actAdd').addEventListener('click', ()=>{
+      const v = document.getElementById('actNew').value.trim(); if(!v) return;
+      m.nextActions.push({id:uid(),label:v,priority:'Medium',done:false});
+      document.getElementById('actNew').value=''; renderActions();
+    });
+    document.getElementById('tagAdd').addEventListener('click', ()=>{
+      const v = document.getElementById('tagNew').value.trim(); if(!v) return;
+      m.tags.push(v); document.getElementById('tagNew').value=''; renderTags();
+    });
+  }
+}
+
+function renderProductTags(){
+  const m=wsMeeting; const wrap=document.getElementById('prodTagsWrap'); if(!wrap) return;
+  wrap.innerHTML = (m.productTags||[]).map((t,i)=>`<span class="pill pill-green">${esc(t)}<span class="tag-del" data-i="${i}">${ic('x')}</span></span>`).join('');
+  wrap.querySelectorAll('.tag-del').forEach(b=>b.addEventListener('click',()=>{ m.productTags.splice(+b.dataset.i,1); renderProductTags(); }));
+}
+function renderKeyPoints(){
+  const m=wsMeeting; const list=document.getElementById('kpList'); if(!list) return;
+  list.innerHTML = (m.keyPoints||[]).map((k,i)=>`<li><input data-i="${i}" value="${esc(k)}"><button class="kp-del" data-del="${i}">${ic('x')}</button></li>`).join('') || `<li style="color:var(--text-muted);">No discussion points yet.</li>`;
+  list.querySelectorAll('input[data-i]').forEach(inp=>inp.addEventListener('input',()=>{ m.keyPoints[+inp.dataset.i]=inp.value; }));
+  list.querySelectorAll('[data-del]').forEach(b=>b.addEventListener('click',()=>{ m.keyPoints.splice(+b.dataset.del,1); renderKeyPoints(); }));
+}
+function renderActions(){
+  const m=wsMeeting; const wrap=document.getElementById('actList'); if(!wrap) return;
+  wrap.innerHTML = (m.nextActions||[]).map(a=>`
+    <div class="action-row ${a.done?'done':''}" data-id="${a.id}">
+      <input type="checkbox" ${a.done?'checked':''} data-chk="${a.id}">
+      <span class="lbl">${esc(a.label)}</span>
+      <select data-pri="${a.id}">
+        <option ${a.priority==='High'?'selected':''}>High</option>
+        <option ${a.priority==='Medium'?'selected':''}>Medium</option>
+        <option ${a.priority==='Low'?'selected':''}>Low</option>
+      </select>
+      <button class="kp-del" data-actdel="${a.id}">${ic('x')}</button>
+    </div>`).join('') || `<div style="color:var(--text-muted);font-size:13px;padding:6px 0;">No next actions yet.</div>`;
+  wrap.querySelectorAll('[data-chk]').forEach(c=>c.addEventListener('change',()=>{
+    const a=m.nextActions.find(x=>x.id===c.dataset.chk); a.done=c.checked; renderActions();
+  }));
+  wrap.querySelectorAll('[data-pri]').forEach(s=>s.addEventListener('change',()=>{
+    const a=m.nextActions.find(x=>x.id===s.dataset.pri); a.priority=s.value;
+  }));
+  wrap.querySelectorAll('[data-actdel]').forEach(b=>b.addEventListener('click',()=>{
+    m.nextActions = m.nextActions.filter(x=>x.id!==b.dataset.actdel); renderActions();
+  }));
+}
+function renderTags(){
+  const m=wsMeeting; const wrap=document.getElementById('tagsWrap'); if(!wrap) return;
+  wrap.innerHTML = (m.tags||[]).map((t,i)=>`<span class="pill pill-purple">${esc(t)}<span class="tag-del" data-i="${i}">${ic('x')}</span></span>`).join('') || `<span style="color:var(--text-muted);font-size:12.5px;">No tags yet.</span>`;
+  wrap.querySelectorAll('.tag-del').forEach(b=>b.addEventListener('click',()=>{ m.tags.splice(+b.dataset.i,1); renderTags(); }));
+}
+function renderAttachments(){
+  const m=wsMeeting; const wrap=document.getElementById('attList'); if(!wrap) return;
+  const rows=[];
+  const a=m.attachments;
+  if(a.businessCard) rows.push({icon:'card',name:a.businessCard.name||'Business Card',sub:fmtBytes(a.businessCard.size),act:()=>previewImageAttachment(a.businessCard)});
+  if(a.brochure) rows.push({icon:'doc',name:a.brochure.name||'Brochure',sub:fmtBytes(a.brochure.size),act: a.brochure.mime==='application/pdf'?null:()=>previewImageAttachment(a.brochure)});
+  if(a.voiceNote) rows.push({icon:'mic',name:'Voice Note',sub:fmtDuration(a.voiceNote.durationSec)+' · '+fmtBytes(a.voiceNote.size),act:()=>previewVoiceNote({blob:a.voiceNote.blob,durationSec:a.voiceNote.durationSec,size:a.voiceNote.size,transcript:a.voiceNote.transcript})});
+  wrap.innerHTML = rows.map((r,i)=>`
+    <div class="att-row" data-i="${i}" style="cursor:${r.act?'pointer':'default'}">
+      <span class="aico">${ICONS[r.icon]}</span>
+      <div style="flex:1;"><div class="an">${esc(r.name)}</div><div class="as">${esc(r.sub)}</div></div>
+    </div>`).join('') || `<div style="color:var(--text-muted);font-size:13px;">No attachments.</div>`;
+  wrap.querySelectorAll('.att-row').forEach((el,i)=>{ if(rows[i].act) el.addEventListener('click',rows[i].act); });
+}
+function previewImageAttachment(att){
+  const url = URL.createObjectURL(att.blob);
+  openModal(`
+    <button class="modal-close" id="mClose">${ic('x')}</button>
+    <div class="modal-title">${esc(att.name||'Attachment')}</div>
+    <img src="${url}" style="width:100%;border-radius:12px;margin-top:10px;">
+  `);
+  document.getElementById('mClose').addEventListener('click', closeModal);
+}
+
+async function saveWorkspace(){
+  const m = wsMeeting;
+  m.updatedAt = Date.now();
+  await DB.putMeeting(m);
+  showScreen('saved');
+  paintSaved(m);
+}
+
+function paintSaved(m){
+  const el = document.getElementById('screen-saved');
+  el.innerHTML = `
+  <style>.saved-wrap{text-align:center;padding-top:30px;}
+    .saved-check{width:64px;height:64px;border-radius:50%;border:2.5px solid var(--green-600);color:var(--green-600);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;}
+    .saved-check svg{width:28px;height:28px;}
+    .saved-next{text-align:left;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:14px;margin:20px 0;font-size:12.8px;color:var(--text-secondary);}
+    .saved-next b{color:var(--text-primary);display:block;margin-bottom:3px;font-size:13.5px;}
+    .saved-btns{display:flex;gap:10px;}
+    .saved-btns .btn{flex:1;}
+  </style>
+  <div class="saved-wrap">
+    <div class="saved-check">${ic('check')}</div>
+    <div style="font-size:18px;font-weight:700;">Meeting Workspace Saved!</div>
+    <div style="font-size:13px;color:var(--text-secondary);margin-top:4px;">Your meeting workspace has been saved successfully.</div>
+    <div class="saved-next"><b>What's next?</b>You can review this meeting anytime from the Meetings tab, or start capturing a new one.</div>
+    <div class="saved-btns">
+      <button class="btn btn-primary" id="viewAllBtn">View All Meetings</button>
+      <button class="btn" id="captureNewBtn">Capture New Meeting</button>
+    </div>
+  </div>`;
+  document.getElementById('viewAllBtn').addEventListener('click', ()=>showScreen('meetings'));
+  document.getElementById('captureNewBtn').addEventListener('click', ()=>{ resetCapture(); showScreen('home'); });
+}
+
+/* ======================= MEETINGS LIST ======================= */
+
+async function renderMeetings(){
+  const meetings = await DB.getAllMeetings();
+  state.meetingsCache = meetings;
+  state.users = await DB.getAllUsers();
+  const el = document.getElementById('screen-meetings');
+  el.innerHTML = `
+  <style>
+    .mrow{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:13px 14px;margin-bottom:10px;cursor:pointer;}
+    .mrow-top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;}
+    .mrow .nm{font-weight:700;font-size:14px;}
+    .mrow .co{font-size:12px;color:var(--text-secondary);margin-top:1px;}
+    .mrow .when{font-size:11px;color:var(--text-muted);white-space:nowrap;}
+    .mrow .tagsrow{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px;}
+    .searchbar{position:relative;margin-bottom:14px;}
+    .searchbar svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--text-muted);}
+    .searchbar input{padding-left:34px;}
+  </style>
+  <div class="page-title">Meetings</div>
+  <div class="page-sub">All captured leads, on and off this device.</div>
+  <div class="searchbar">${ICONS.search}<input class="input" id="mSearch" placeholder="Search by name, company or tag…" value="${esc(state.meetingsFilter)}"></div>
+  <div id="mList"></div>
+  `;
+  document.getElementById('mSearch').addEventListener('input', (e)=>{ state.meetingsFilter = e.target.value; paintMeetingsList(); });
+  paintMeetingsList();
+}
+
+function paintMeetingsList(){
+  const q = state.meetingsFilter.trim().toLowerCase();
+  let list = state.meetingsCache;
+  if(q){
+    list = list.filter(m=>{
+      const hay = [m.contact.name,m.contact.company,...(m.tags||[]),...(m.productTags||[])].join(' ').toLowerCase();
+      return hay.includes(q);
+    });
+  }
+  const wrap = document.getElementById('mList');
+  if(!list.length){
+    wrap.innerHTML = `<div class="empty-state">${ICONS.doc}<div class="t">No meetings yet</div><div class="s">Capture your first lead from the Home tab.</div></div>`;
+    return;
+  }
+  const showCapturedBy = state.users.length>1;
+  wrap.innerHTML = list.map(m=>`
+    <div class="mrow" data-id="${m.id}">
+      <div class="mrow-top">
+        <div>
+          <div class="nm">${esc(m.contact.name||'Untitled contact')}</div>
+          <div class="co">${esc(m.contact.company||'—')}</div>
+        </div>
+        <div style="text-align:right;">
+          <div class="when">${timeAgo(m.createdAt)}</div>
+          <div style="margin-top:4px;">${m.status==='refined'?'<span class="pill pill-green">Refined</span>':'<span class="pill pill-gray">Needs refine</span>'}</div>
+        </div>
+      </div>
+      <div class="tagsrow">
+        ${showCapturedBy && m.capturedBy ? `<span class="pill pill-gray">${ic('users')} ${esc(m.capturedBy.name)}</span>` : ''}
+        ${(m.tags||[]).slice(0,4).map(t=>`<span class="pill pill-purple">${esc(t)}</span>`).join('')}
+      </div>
+    </div>`).join('');
+  wrap.querySelectorAll('.mrow').forEach(row=>{
+    row.addEventListener('click', ()=>{ state.currentMeetingId = row.dataset.id; showScreen('workspace'); });
+  });
+}
+
+/* ======================= CONTACTS ======================= */
+
+function contactKey(m){ return (m.contact.email||'').toLowerCase() || ((m.contact.name||'')+'|'+(m.contact.company||'')).toLowerCase(); }
+
+async function renderContacts(){
+  const meetings = await DB.getAllMeetings();
+  const map = new Map();
+  meetings.forEach(m=>{
+    if(!m.contact.name && !m.contact.company) return;
+    const k = contactKey(m);
+    if(!map.has(k)) map.set(k, {contact:m.contact, meetings:[]});
+    map.get(k).meetings.push(m);
+  });
+  const contacts = Array.from(map.values()).sort((a,b)=>b.meetings[0].createdAt-a.meetings[0].createdAt);
+  const el = document.getElementById('screen-contacts');
+  el.innerHTML = `
+  <div class="page-title">Contacts</div>
+  <div class="page-sub">${contacts.length} contact${contacts.length===1?'':'s'} across all your meetings.</div>
+  <div id="cList"></div>
+  `;
+  const wrap = document.getElementById('cList');
+  if(!contacts.length){
+    wrap.innerHTML = `<div class="empty-state">${ICONS.users}<div class="t">No contacts yet</div><div class="s">Contacts appear here once you save a meeting.</div></div>`;
+    return;
+  }
+  wrap.innerHTML = contacts.map((c,i)=>`
+    <div class="mrow" data-i="${i}">
+      <div class="mrow-top">
+        <div>
+          <div class="nm">${esc(c.contact.name||'Unnamed')}</div>
+          <div class="co">${esc(c.contact.company||'—')}${c.contact.designation?' · '+esc(c.contact.designation):''}</div>
+        </div>
+        <div class="pill pill-blue">${c.meetings.length} meeting${c.meetings.length===1?'':'s'}</div>
+      </div>
+    </div>`).join('');
+  wrap.querySelectorAll('.mrow').forEach(row=>{
+    row.addEventListener('click', ()=>renderContactDetail(contacts[+row.dataset.i]));
+  });
+}
+
+function renderContactDetail(c){
+  showScreen('contact-detail');
+  const el = document.getElementById('screen-contact-detail');
+  el.innerHTML = `
+  <div class="ws-head" style="margin-bottom:14px;">
+    <button class="back-btn" id="cdBack">${ic('chev')}</button>
+    <div>
+      <div class="page-title" style="margin:0;">${esc(c.contact.name||'Unnamed')}</div>
+      <div class="page-sub" style="margin:2px 0 0;">${esc(c.contact.company||'')}</div>
+    </div>
+  </div>
+  <div class="card" style="margin-bottom:16px;">
+    ${c.contact.email?`<div class="kv-row"><span class="k">Email</span><span>${esc(c.contact.email)}</span></div>`:''}
+    ${c.contact.phone?`<div class="kv-row"><span class="k">Phone</span><span>${esc(c.contact.phone)}</span></div>`:''}
+    ${c.contact.location?`<div class="kv-row"><span class="k">Location</span><span>${esc(c.contact.location)}</span></div>`:''}
+  </div>
+  <div class="section-label">Meeting history</div>
+  <div id="cdMeetings"></div>
+  `;
+  document.getElementById('cdBack').addEventListener('click', ()=>showScreen('contacts'));
+  document.getElementById('cdMeetings').innerHTML = c.meetings.map(m=>`
+    <div class="mrow" data-id="${m.id}">
+      <div class="mrow-top">
+        <div class="nm" style="font-size:13px;">${fmtDate(m.createdAt)}</div>
+        <div>${m.status==='refined'?'<span class="pill pill-green">Refined</span>':'<span class="pill pill-gray">Draft</span>'}</div>
+      </div>
+      ${m.aiSummary?`<div class="co" style="margin-top:6px;">${esc(m.aiSummary)}</div>`:''}
+    </div>`).join('');
+  el.querySelectorAll('#cdMeetings .mrow').forEach(row=>{
+    row.addEventListener('click', ()=>{ state.currentMeetingId=row.dataset.id; showScreen('workspace'); });
+  });
+}
+
+/* ======================= REPORTS ======================= */
+
+async function renderReports(){
+  const meetings = await DB.getAllMeetings();
+  const total = meetings.length;
+  const refined = meetings.filter(m=>m.status==='refined').length;
+  const pending = total - refined;
+  const weekAgo = Date.now() - 7*86400000;
+  const thisWeek = meetings.filter(m=>m.createdAt>=weekAgo).length;
+  const tagCounts = {};
+  meetings.forEach(m=>(m.tags||[]).concat(m.productTags||[]).forEach(t=>{ tagCounts[t]=(tagCounts[t]||0)+1; }));
+  const topTags = Object.entries(tagCounts).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  const maxCount = topTags.length ? topTags[0][1] : 1;
+
+  const el = document.getElementById('screen-reports');
+  el.innerHTML = `
+  <style>
+    .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px;}
+    .stat-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:14px;}
+    .stat-card .num{font-size:22px;font-weight:800;}
+    .stat-card .lbl{font-size:11.5px;color:var(--text-secondary);font-weight:600;margin-top:2px;}
+    .bar-row{margin-bottom:10px;}
+    .bar-row .lbl{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:4px;}
+    .bar-track{height:8px;background:#eef0f5;border-radius:6px;overflow:hidden;}
+    .bar-fill{height:100%;background:var(--blue-500);border-radius:6px;}
+  </style>
+  <div class="page-title">Reports</div>
+  <div class="page-sub">A quick pulse on your exhibition pipeline.</div>
+  <div class="stat-grid">
+    <div class="stat-card"><div class="num">${total}</div><div class="lbl">Total leads</div></div>
+    <div class="stat-card"><div class="num">${thisWeek}</div><div class="lbl">Captured this week</div></div>
+    <div class="stat-card"><div class="num">${refined}</div><div class="lbl">Refined by AI</div></div>
+    <div class="stat-card"><div class="num">${pending}</div><div class="lbl">Pending refine</div></div>
+  </div>
+  <div class="section-label">Top tags &amp; interests</div>
+  <div class="card">
+    ${topTags.length ? topTags.map(([t,n])=>`
+      <div class="bar-row">
+        <div class="lbl"><span>${esc(t)}</span><span>${n}</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${Math.round(n/maxCount*100)}%"></div></div>
+      </div>`).join('') : `<div style="color:var(--text-muted);font-size:13px;">Tags will show up here once you refine a few meetings.</div>`}
+  </div>
+  `;
+}
+
+/* ======================= SETTINGS ======================= */
+
+async function renderSettings(){
+  const meetings = await DB.getAllMeetings();
+  const backupInfo = { lastBackupAt: await DB.getSetting('lastBackupAt', null) };
+  const users = await DB.getAllUsers();
+  state.users = users;
+  const isAdmin = state.activeUser.role==='admin';
+  const el = document.getElementById('screen-settings');
+  el.innerHTML = `
+  <div class="page-title">Settings</div>
+  <div class="page-sub">Your profile, team, data and export options.</div>
+
+  <div class="section-label">Your Profile</div>
+  <div class="card" style="margin-bottom:16px;">
+    <div class="field"><label class="flabel">Name</label><input class="input" id="setName" value="${esc(state.activeUser.name)}"></div>
+    <div class="field" style="margin-bottom:0;"><label class="flabel">Email (used when forwarding leads)</label><input class="input" id="setEmail" type="email" placeholder="you@company.com" value="${esc(state.activeUser.email||'')}"></div>
+  </div>
+
+  <div class="section-label">AI Refine</div>
+  <div class="card" style="margin-bottom:16px;">
+    <div style="font-size:12.3px;color:var(--text-secondary);line-height:1.45;">
+      "Refine with AI" is completely free — no card, no Anthropic account needed. The first time you tap it, it'll ask you to sign in
+      with a free account (email or Google, takes a few seconds) so your usage is tracked to you instead of costing anything on this end.
+      After that first time, it just works.
+    </div>
+  </div>
+
+  <div class="section-label">Team ${isAdmin?'<span class="pill pill-blue" style="text-transform:none;letter-spacing:0;">Admin view</span>':''}</div>
+  <div class="card" style="margin-bottom:16px;">
+    <div id="teamList"></div>
+    ${isAdmin?`
+    <div class="addrow" style="margin-top:10px;flex-wrap:wrap;">
+      <input class="input" id="newUserName" placeholder="Name" style="flex:1 1 100%;margin-bottom:6px;">
+      <input class="input" id="newUserEmail" placeholder="Email (optional)" style="flex:1 1 100%;margin-bottom:6px;">
+      <select class="input" id="newUserRole" style="flex:1;">
+        <option value="member">Member</option>
+        <option value="admin">Admin</option>
+      </select>
+      <button class="btn btn-primary" id="addUserBtn" style="flex:0 0 auto;">${ic('plus')} Add</button>
+    </div>`
+    : `<div style="font-size:12px;color:var(--text-muted);margin-top:8px;">Only admins can add, remove, or change roles for team members.</div>`}
+  </div>
+
+  <div class="section-label">Data</div>
+  <div class="card" style="margin-bottom:16px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <div><div style="font-weight:700;font-size:13.5px;">${meetings.length} meeting${meetings.length===1?'':'s'} stored</div>
+      <div style="font-size:11.5px;color:var(--text-secondary);">Saved locally on this device via IndexedDB.</div></div>
+    </div>
+    <button class="btn btn-block" id="exportXlsBtn" style="margin-bottom:8px;">${ic('download')} Export all to Excel</button>
+    ${isAdmin?`<button class="btn btn-block btn-danger" id="clearAllBtn">${ic('trash')} Clear all data</button>`
+      : `<button class="btn btn-block" disabled title="Only admins can clear all data">${ic('trash')} Clear all data — admin only</button>`}
+  </div>
+
+  <div class="section-label">Backup</div>
+  <div class="card" style="margin-bottom:16px;">
+    <div style="font-weight:700;font-size:13.5px;margin-bottom:4px;">Local backup file</div>
+    <div style="font-size:12.3px;color:var(--text-secondary);line-height:1.45;margin-bottom:12px;">
+      Works like a WhatsApp backup: download a single file with everything (leads, photos, voice notes). Keep it in Downloads,
+      email it to yourself, or drop it in Google Drive/WhatsApp yourself — then Restore it on any device, anytime, no login needed.
+      ${backupInfo.lastBackupAt ? `<br><br>Last backup: <b style="color:var(--text-primary)">${timeAgo(backupInfo.lastBackupAt)}</b>` : ''}
+    </div>
+    <button class="btn btn-block btn-primary" id="backupNowBtn" style="margin-bottom:8px;">${ic('download')} Download Backup File</button>
+    <button class="btn btn-block" id="restoreBtn">${ic('save')} Restore from Backup File</button>
+    <input type="file" id="restoreInput" accept="application/json" style="display:none">
+  </div>
+
+  <div class="section-label">Install</div>
+  <div class="card" style="margin-bottom:16px;font-size:12.5px;color:var(--text-secondary);line-height:1.55;">
+    <b style="color:var(--text-primary);">On your phone:</b> open this app in Chrome/Safari, then use "Add to Home Screen" so it opens full-screen like a real app, offline included.<br><br>
+    <b style="color:var(--text-primary);">On a desktop computer:</b> open it in Chrome or Edge, then click the install icon (⊕) in the address bar — or the menu → "Install SIC AI Companion" — to add it as a proper desktop app icon.
+  </div>
+
+  <div class="section-label">About</div>
+  <div class="card" style="font-size:12.5px;color:var(--text-secondary);line-height:1.5;">
+    SIC AI Companion — exhibition lead capture, built for offline-first use. Works without signal; AI refine runs manually whenever you tap it and have a connection.
+  </div>
+  `;
+  renderTeamList(users, isAdmin);
+  document.getElementById('setName').addEventListener('change', async (e)=>{
+    state.activeUser.name = e.target.value.trim() || state.activeUser.name;
+    await DB.putUser(state.activeUser);
+    state.profile.name = state.activeUser.name;
+    paintTopbarUser();
+    toast('Profile updated.');
+  });
+  document.getElementById('setEmail').addEventListener('change', async (e)=>{
+    state.activeUser.email = e.target.value.trim();
+    await DB.putUser(state.activeUser);
+    state.profile.email = state.activeUser.email;
+    toast('Profile updated.');
+  });
+  document.getElementById('exportXlsBtn').addEventListener('click', exportAllToExcel);
+  const clearBtn = document.getElementById('clearAllBtn');
+  if(clearBtn) clearBtn.addEventListener('click', confirmClearAll);
+  document.getElementById('backupNowBtn').addEventListener('click', exportBackup);
+  document.getElementById('restoreBtn').addEventListener('click', ()=>document.getElementById('restoreInput').click());
+  document.getElementById('restoreInput').addEventListener('change', (e)=>{
+    const file = e.target.files[0]; if(file) importBackupFile(file);
+    e.target.value='';
+  });
+  if(isAdmin){
+    document.getElementById('addUserBtn').addEventListener('click', async ()=>{
+      const name = document.getElementById('newUserName').value.trim();
+      const email = document.getElementById('newUserEmail').value.trim();
+      const role = document.getElementById('newUserRole').value;
+      if(!name){ toast('Enter a name for the new team member.'); return; }
+      await DB.putUser({ id:uid(), name, email, role, createdAt:Date.now() });
+      toast(name+' added to the team.');
+      renderSettings();
+    });
+  }
+}
+
+function renderTeamList(users, isAdmin){
+  const wrap = document.getElementById('teamList'); if(!wrap) return;
+  const adminCount = users.filter(u=>u.role==='admin').length;
+  wrap.innerHTML = users.map(u=>`
+    <div class="mrow" style="cursor:default;${u.id===state.activeUser.id?'border-color:var(--blue-500);':''}" data-uid="${u.id}">
+      <div class="mrow-top">
+        <div>
+          <div class="nm">${esc(u.name)} ${u.id===state.activeUser.id?'<span class="pill pill-blue">You</span>':''}</div>
+          <div class="co">${esc(u.email||'No email set')}</div>
+        </div>
+        ${isAdmin?`
+        <div style="display:flex;gap:6px;align-items:center;">
+          <select class="input" data-role="${u.id}" style="padding:4px 6px;font-size:11px;">
+            <option value="member" ${u.role==='member'?'selected':''}>Member</option>
+            <option value="admin" ${u.role==='admin'?'selected':''}>Admin</option>
+          </select>
+          <button class="kp-del" data-deluser="${u.id}" title="Remove">${ic('trash')}</button>
+        </div>`
+        : `<span class="pill ${u.role==='admin'?'pill-blue':'pill-gray'}">${u.role==='admin'?'Admin':'Member'}</span>`}
+      </div>
+    </div>`).join('');
+  if(!isAdmin) return;
+  wrap.querySelectorAll('[data-role]').forEach(sel=>{
+    sel.addEventListener('change', async ()=>{
+      const u = users.find(x=>x.id===sel.dataset.role);
+      if(u.role==='admin' && sel.value==='member' && adminCount<=1){
+        toast("You need at least one admin — add another admin first.");
+        sel.value='admin'; return;
+      }
+      u.role = sel.value; await DB.putUser(u);
+      if(u.id===state.activeUser.id) state.activeUser.role = sel.value;
+      toast(u.name+"'s role updated.");
+      renderSettings();
+    });
+  });
+  wrap.querySelectorAll('[data-deluser]').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const u = users.find(x=>x.id===btn.dataset.deluser);
+      if(u.role==='admin' && adminCount<=1){ toast("Can't remove the only admin."); return; }
+      openModal(`
+        <button class="modal-close" id="mClose">${ic('x')}</button>
+        <div class="modal-title">Remove ${esc(u.name)}?</div>
+        <div class="modal-sub">They'll no longer appear in the team list. Meetings they already captured stay on this device.</div>
+        <div style="display:flex;gap:10px;">
+          <button class="btn" id="cancelDelUser" style="flex:1;">Cancel</button>
+          <button class="btn btn-danger" id="confirmDelUser" style="flex:1;">Remove</button>
+        </div>`);
+      document.getElementById('mClose').addEventListener('click', closeModal);
+      document.getElementById('cancelDelUser').addEventListener('click', closeModal);
+      document.getElementById('confirmDelUser').addEventListener('click', async ()=>{
+        await DB.deleteUser(u.id); closeModal();
+        if(u.id===state.activeUser.id){
+          const remaining = await DB.getAllUsers();
+          state.activeUser = remaining[0];
+          await DB.setSetting('activeUserId', state.activeUser.id);
+          paintTopbarUser();
+        }
+        toast('Removed from team.');
+        renderSettings();
+      });
+    });
+  });
+}
+
+/* ======================= SWITCH USER ======================= */
+
+function openSwitchUserModal(){
+  const users = state.users;
+  openModal(`
+    <button class="modal-close" id="mClose">${ic('x')}</button>
+    <div class="modal-title">Switch user</div>
+    <div class="modal-sub">Pick who's using this device right now — captures get attributed to them.</div>
+    <div id="switchList"></div>
+    <button class="btn btn-block" id="goTeamBtn" style="margin-top:10px;">${ic('users')} Manage team in Settings</button>
+  `);
+  document.getElementById('mClose').addEventListener('click', closeModal);
+  const list = document.getElementById('switchList');
+  list.innerHTML = users.map(u=>`
+    <div class="mrow" data-suid="${u.id}" style="${u.id===state.activeUser.id?'border-color:var(--blue-500);background:var(--blue-50);':''}cursor:pointer;">
+      <div class="mrow-top">
+        <div>
+          <div class="nm">${esc(u.name)}</div>
+          <div class="co">${esc(u.email||'')}</div>
+        </div>
+        <span class="pill ${u.role==='admin'?'pill-blue':'pill-gray'}">${u.role==='admin'?'Admin':'Member'}</span>
+      </div>
+    </div>`).join('');
+  list.querySelectorAll('.mrow').forEach(row=>{
+    row.addEventListener('click', async ()=>{
+      const u = users.find(x=>x.id===row.dataset.suid);
+      state.activeUser = u; state.profile.name=u.name; state.profile.email=u.email||'';
+      await DB.setSetting('activeUserId', u.id);
+      paintTopbarUser();
+      closeModal();
+      toast('Switched to '+u.name+'.');
+      if(['home','meetings','contacts','reports','settings'].includes(state.screen)) showScreen(state.screen);
+    });
+  });
+  document.getElementById('goTeamBtn').addEventListener('click', ()=>{ closeModal(); showScreen('settings'); });
+}
+
+
+/* ---- Local backup file (export/import), WhatsApp-style ---- */
+
+function base64ToBlob(base64, mime){
+  const chars = atob(base64);
+  const bytes = new Uint8Array(chars.length);
+  for(let i=0;i<chars.length;i++) bytes[i] = chars.charCodeAt(i);
+  return new Blob([bytes], {type:mime});
+}
+
+async function blobFieldToBase64(field){
+  if(!field || !field.blob) return null;
+  const durl = await blobToDataURL(field.blob);
+  return Object.assign({}, field, { blob:undefined, base64: dataURLToBase64(durl) });
+}
+async function base64FieldToBlob(field){
+  if(!field || !field.base64) return null;
+  return Object.assign({}, field, { base64:undefined, blob: base64ToBlob(field.base64, field.mime||'application/octet-stream') });
+}
+
+async function exportBackup(){
+  toast('Preparing your backup file…');
+  const meetings = await DB.getAllMeetings();
+  const packedMeetings = [];
+  for(const m of meetings){
+    const mm = JSON.parse(JSON.stringify(m, (k,v)=> k==='blob' ? undefined : v));
+    mm.attachments = {
+      businessCard: await blobFieldToBase64(m.attachments.businessCard),
+      brochure: await blobFieldToBase64(m.attachments.brochure),
+      voiceNote: await blobFieldToBase64(m.attachments.voiceNote)
+    };
+    packedMeetings.push(mm);
+  }
+  const payload = {
+    app:'SIC AI Companion', backupVersion:1, exportedAt: Date.now(),
+    profile: state.profile,
+    meetings: packedMeetings
+  };
+  const json = JSON.stringify(payload);
+  const blob = new Blob([json], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'SIC_AI_Companion_Backup_'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url), 4000);
+  await DB.setSetting('lastBackupAt', Date.now());
+  toast('Backup downloaded. Keep it somewhere safe.');
+  renderSettings();
+}
+
+function importBackupFile(file){
+  const reader = new FileReader();
+  reader.onload = async ()=>{
+    try{
+      const payload = JSON.parse(reader.result);
+      if(!payload || !Array.isArray(payload.meetings)) throw new Error('bad file');
+      openModal(`
+        <button class="modal-close" id="mClose">${ic('x')}</button>
+        <div class="modal-title">Restore backup?</div>
+        <div class="modal-sub">This file has ${payload.meetings.length} meeting${payload.meetings.length===1?'':'s'}${payload.exportedAt?', backed up '+timeAgo(payload.exportedAt):''}. Restoring adds them to what's already on this device (existing meetings with the same ID are updated, nothing else is touched).</div>
+        <button class="btn btn-primary btn-block" id="confirmRestore">${ic('save')} Restore now</button>
+      `);
+      document.getElementById('mClose').addEventListener('click', closeModal);
+      document.getElementById('confirmRestore').addEventListener('click', async ()=>{
+        closeModal();
+        toast('Restoring backup…');
+        for(const mm of payload.meetings){
+          mm.attachments = {
+            businessCard: await base64FieldToBlob(mm.attachments && mm.attachments.businessCard),
+            brochure: await base64FieldToBlob(mm.attachments && mm.attachments.brochure),
+            voiceNote: await base64FieldToBlob(mm.attachments && mm.attachments.voiceNote)
+          };
+          await DB.putMeeting(mm);
+        }
+        toast('Backup restored — '+payload.meetings.length+' meeting(s) loaded.');
+        renderSettings();
+      });
+    }catch(err){
+      toast("That doesn't look like a valid backup file.");
+    }
+  };
+  reader.readAsText(file);
+}
+
+
+function confirmClearAll(){
+  openModal(`
+    <button class="modal-close" id="mClose">${ic('x')}</button>
+    <div class="modal-title">Clear all data?</div>
+    <div class="modal-sub">This permanently deletes every meeting stored on this device. This can't be undone.</div>
+    <div style="display:flex;gap:10px;">
+      <button class="btn" id="cancelClear" style="flex:1;">Cancel</button>
+      <button class="btn btn-danger" id="confirmClear" style="flex:1;">Delete everything</button>
+    </div>
+  `);
+  document.getElementById('mClose').addEventListener('click', closeModal);
+  document.getElementById('cancelClear').addEventListener('click', closeModal);
+  document.getElementById('confirmClear').addEventListener('click', async ()=>{
+    await DB.clearAll(); closeModal(); toast('All data cleared.'); renderSettings();
+  });
+}
+
+/* ======================= EXCEL EXPORT ======================= */
+
+async function exportAllToExcel(){
+  if(typeof XLSX==='undefined'){ toast('Excel library failed to load — check your connection and retry.'); return; }
+  const meetings = await DB.getAllMeetings();
+  if(!meetings.length){ toast('No meetings to export yet.'); return; }
+  const rows = meetings.map(m=>({
+    'Date': fmtDate(m.createdAt),
+    'Status': m.status,
+    'Name': m.contact.name||'',
+    'Company': m.contact.company||'',
+    'Designation': m.contact.designation||'',
+    'Email': m.contact.email||'',
+    'Phone': m.contact.phone||'',
+    'Location': m.contact.location||'',
+    'Product Tags': (m.productTags||[]).join(', '),
+    'AI Summary': m.aiSummary||'',
+    'Key Discussion Points': (m.keyPoints||[]).join(' | '),
+    'Next Actions': (m.nextActions||[]).map(a=>`${a.label} [${a.priority}]${a.done?' (done)':''}`).join(' | '),
+    'Notes': m.notes||'',
+    'Tags': (m.tags||[]).join(', ')
+  }));
+  const ws = XLSX.utils.json_to_sheet(rows);
+  ws['!cols'] = Object.keys(rows[0]).map(k=>({wch: Math.min(40, Math.max(12, k.length+4))}));
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, ws, 'Meetings');
+  XLSX.writeFile(wb, 'SIC_AI_Companion_Leads_'+new Date().toISOString().slice(0,10)+'.xlsx');
+  toast('Excel file downloaded.');
+}
+
+/* ======================= FORWARD BY EMAIL ======================= */
+
+function buildLeadEmailBody(m, remarks){
+  const c = m.contact;
+  let lines = [];
+  lines.push(`Lead: ${c.name||'—'}${c.company?' — '+c.company:''}`);
+  if(c.designation) lines.push(`Designation: ${c.designation}`);
+  if(c.email) lines.push(`Email: ${c.email}`);
+  if(c.phone) lines.push(`Phone: ${c.phone}`);
+  if(c.location) lines.push(`Location: ${c.location}`);
+  if((m.productTags||[]).length) lines.push(`Interest: ${m.productTags.join(', ')}`);
+  if(m.aiSummary) lines.push('', 'Summary:', m.aiSummary);
+  if((m.keyPoints||[]).length) lines.push('', 'Key discussion points:', ...m.keyPoints.map(k=>'- '+k));
+  if((m.nextActions||[]).length) lines.push('', 'Next actions:', ...m.nextActions.map(a=>`- ${a.label} [${a.priority}]`));
+  if(m.notes) lines.push('', 'Notes:', m.notes);
+  if(remarks) lines.push('', `--- Remarks from ${state.profile.name} ---`, remarks);
+  lines.push('', 'Sent from SIC AI Companion');
+  return lines.join('\n');
+}
+
+function openForwardModal(m){
+  openModal(`
+    <button class="modal-close" id="mClose">${ic('x')}</button>
+    <div class="modal-title">Forward this lead</div>
+    <div class="modal-sub">Opens your email app with the lead details and your remarks filled in.</div>
+    <div class="field"><label class="flabel">To</label><input class="input" id="fwTo" type="email" placeholder="colleague@company.com"></div>
+    <div class="field"><label class="flabel">Your remarks</label><textarea class="input" id="fwRemarks" rows="3" placeholder="Add any remarks for your colleague…"></textarea></div>
+    <button class="btn btn-primary btn-block" id="fwSend">${ic('mail')} Open in Email App</button>
+  `);
+  document.getElementById('mClose').addEventListener('click', closeModal);
+  document.getElementById('fwSend').addEventListener('click', ()=>{
+    const to = document.getElementById('fwTo').value.trim();
+    const remarks = document.getElementById('fwRemarks').value.trim();
+    if(!to){ toast('Add a recipient email first.'); return; }
+    const subject = `Lead: ${m.contact.name||'New lead'}${m.contact.company?' — '+m.contact.company:''}`;
+    const body = buildLeadEmailBody(m, remarks);
+    const mailto = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = mailto;
+    closeModal();
+  });
+}
+
+})();
+
+
+</script>
+</body>
+</html>
